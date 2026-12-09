@@ -63,6 +63,9 @@ Text: e-Laws, https://www.ontario.ca/laws. © King's Printer for Ontario. Ontari
 and regulations without charge or permission, if reproduced accurately with this acknowledgement. This is not an
 official version. The downloaded text (`src/`) and the parsed text (`build/`) are not kept in the repository.
 
+Code, kernel and tools: MIT ([LICENSE](LICENSE)). The licence does not cover the text of statutes and regulations
+quoted in `data/` and in the generated Lean files, which stays under Crown copyright as above.
+
 Method: lexifina/lean-us-law (CC0) and andrewkoumoudjian/lean-qc-law (no licence stated; no code copied from it).
 
 ## Run
