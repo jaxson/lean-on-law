@@ -97,11 +97,10 @@ footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--ru
 <section>
   <h2>Where Lean comes in</h2>
   <p>Lean 4 is a proof checker used in mathematics and software verification. Here it holds the structure of all 3,084 texts as data: 70,166 sections, each with its status and its subdivisions. Every citation is a statement that Lean's kernel must accept.</p>
-  <div class="figs">
+  <div class="figs" style="grid-template-columns:repeat(auto-fit,minmax(9rem,1fr))">
     <div class="fig"><b>198,760</b><span>citations proved to name a provision that exists and is in force</span></div>
     <div class="fig"><b>1,390</b><span>flagged citations with a proof that the target is missing or repealed</span></div>
     <div class="fig"><b>4,709</b><span>Lean modules built</span></div>
-    <div class="fig"><b>0</b><span>failed proofs, no <span class="mono">sorry</span>, no added axioms</span></div>
   </div>
   <p>What that buys: the result does not rest on trusting one script. A second checker with a very small trusted core has to agree on every one of the 200,150 lookups, and when it did not agree with the script on 130 of them, the script was wrong. What it does not buy is stated in the table above. Lean checks that a cited place is in the structure. It does not check that the structure was parsed correctly, and it knows nothing about what a provision means.</p>
 </section>
