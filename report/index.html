@@ -66,7 +66,7 @@ footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--ru
 <header style="display:flex;flex-direction:column;gap:0.9rem">
   <div class="kicker">An experiment in Lean 4 · e-Laws current to 27 November 2026 · run 9 December 2026</div>
   <h1>Ontario Law Audit for Red Tape Using Lean</h1>
-  <p class="lede">This experiment used AI and the Lean 4 proof checker to read every cross-reference in Ontario's statutes and regulations in force and check where each one points. All of the work was done by AI. Every lookup was machine-checked in Lean. Of 203,950 that resolve, most land on a provision that exists and is in force. 412 do not, by the judgment of two independent readings.</p>
+  <p class="lede">This experiment used AI and the Lean 4 proof checker to read every cross-reference in Ontario's statutes and regulations in force and check where each one points. All of the work was done by AI. Every lookup was machine-checked in Lean. Of 203,950 that resolve, most land on a provision that exists and is in force. 412 do not, by the judgment of two independent AI readings.</p>
   <p>This is a citation audit. It is not a formalization of Ontario law, and the number is not a count of legal errors. The section below says why, and credits the people who made that argument.</p>
   <p class="muted small">An AI experiment run by Jaxson Khan. Claude wrote the code, did the readings and re-checks, and drafted this page. No person reviewed the findings. Code and data: <a href="https://github.com/jaxson/lean-on-law">github.com/jaxson/lean-on-law</a>.</p>
 </header>
@@ -76,7 +76,7 @@ footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--ru
     <div class="fig"><b>3,084</b><span>statutes and regulations in force</span></div>
     <div class="fig"><b>203,950</b><span>citations resolved to a provision in force</span></div>
     <div class="fig"><b>1,390</b><span>citations flagged by script</span></div>
-    <div class="fig main"><b>412</b><span>confirmed by both readers</span></div>
+    <div class="fig main"><b>412</b><span>confirmed by both AI readers</span></div>
   </div>
 </section>
 
@@ -92,7 +92,7 @@ footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--ru
     <tr><td>The errors are found by scripts and model readings, then credited to Lean.</td><td>Yes, that is how the findings are made.</td><td>Each number on this page is labelled by how it was produced: script, official record, model reading, or an AI re-check against the source text.</td></tr>
     <tr><td>Some "proofs" are trivial, such as checking that an evidence string is not empty.</td><td>It did in the first draft.</td><td>Removed. Nothing that rests on a reading or a table carries a theorem.</td></tr>
     <tr><td>Some reported contradictions are not contradictions. Two lower bounds, such as "not within 5 days" and "not within 24 hours", can both hold.</td><td>Not tested.</td><td>No claim is made that two rules conflict. This audit only asks whether a cited provision exists and is in force.</td></tr>
-    <tr><td>Counts of flagged items are presented as counts of errors.</td><td>The risk is real.</td><td>The funnel below shows all 1,390 flagged items and what the readers made of them. A third were the script's own misreadings.</td></tr>
+    <tr><td>Counts of flagged items are presented as counts of errors.</td><td>The risk is real.</td><td>The funnel below shows all 1,390 flagged items and what the AI readers made of them. A third were the script's own misreadings.</td></tr>
     </tbody>
   </table></div>
   <p>On Bommarito's five levels, this work sits at level 1: a citation graph. Rules you can execute and test are level 3. Nobody has done that for Ontario, and this does not.</p>
@@ -112,18 +112,18 @@ footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--ru
 
 <section>
   <h2>From 1,390 flagged citations to 412</h2>
-  <p>A script flagged a citation when the provision it names is missing, is repealed, or sits one level below where the citation puts it. Two model readers then judged each flagged item separately, without seeing each other's answer. They agreed on 93.2% of items. An item counts only when both said it is a live citation of a dead or missing provision.</p>
-  <div class="bar" role="img" aria-label="Of 1,390 flagged citations: 412 confirmed by both readers, 355 intended, 473 script misreadings, 150 split or unsure">
+  <p>A script flagged a citation when the provision it names is missing, is repealed, or sits one level below where the citation puts it. Two AI readers then judged each flagged item separately, without seeing each other's answer. They agreed on 93.2% of items. An item counts only when both said it is a live citation of a dead or missing provision.</p>
+  <div class="bar" role="img" aria-label="Of 1,390 flagged citations: 412 confirmed by both AI readers, 355 intended, 473 script misreadings, 150 split or unsure">
     <div style="width:29.6%;background:var(--c-fault)"></div>
     <div style="width:25.5%;background:var(--c-intended)"></div>
     <div style="width:34.0%;background:var(--c-misread)"></div>
     <div style="width:10.8%;background:var(--c-split)"></div>
   </div>
   <div class="legend">
-    <div><span class="sw" style="background:var(--c-fault)"></span><span><b>412</b> confirmed: both readers say the text relies on a provision that is gone or misnamed</span></div>
+    <div><span class="sw" style="background:var(--c-fault)"></span><span><b>412</b> confirmed: both AI readers say the text relies on a provision that is gone or misnamed</span></div>
     <div><span class="sw" style="background:var(--c-intended)"></span><span><b>355</b> intended: historical or transitional wording, correct as written</span></div>
     <div><span class="sw" style="background:var(--c-misread)"></span><span><b>473</b> script misreadings: the citation is to a federal Act, a tariff, a code or another document</span></div>
-    <div><span class="sw" style="background:var(--c-split)"></span><span><b>150</b> readers disagreed or could not decide. Not counted.</span></div>
+    <div><span class="sw" style="background:var(--c-split)"></span><span><b>150</b> AI readers disagreed or could not decide. Not counted.</span></div>
   </div>
 </section>
 
@@ -189,9 +189,9 @@ footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--ru
     <p><b>The 412 are AI judgments of an AI-written parse.</b> The AI re-checked a handful against the source text. No person has checked any of them.</p>
   </div>
   <ul>
-    <li>The parser is new. If it misreads a section, both readers and Lean inherit the mistake. The readers saw the parsed structure, not the e-Laws page.</li>
+    <li>The parser is new. If it misreads a section, both AI readers and Lean inherit the mistake. The AI readers saw the parsed structure, not the e-Laws page.</li>
     <li>The script skipped about 20,000 citations it could not place, including those to federal Acts and to documents named only in context. Faults in those are not counted.</li>
-    <li>150 items where the readers disagreed are left out. Some are real.</li>
+    <li>150 items where the AI readers disagreed are left out. Some are real.</li>
     <li>French was compared only for statute structure. French regulations were not downloaded. One statute returned no French version from the e-Laws service.</li>
     <li>e-Laws is a consolidation with a currency date. A provision can be amended between that date and today.</li>
     <li>A stale citation is a drafting defect. It is often harmless. This audit cannot tell which ones change an outcome.</li>
@@ -219,7 +219,7 @@ footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--ru
     <li><b>Parse.</b> Cut each text into sections and subdivisions with their status: in force, repealed, omitted, or not yet in force. 70,166 sections.</li>
     <li><b>Read citations.</b> Regular expressions read forms such as <span class="mono">paragraph 3 of subsection 12 (1) of the Planning Act</span> and look up the place named.</li>
     <li><b>Re-check in Lean.</b> The structure and 198,760 citations are written as Lean data and each lookup is checked again. 4,709 modules, no failures.</li>
-    <li><b>Two blind readings.</b> 80 model readers, each given a batch of flagged items with the citing words and the cited section's structure.</li>
+    <li><b>Two blind readings.</b> 80 AI readers (Claude Opus 5.5), each given a batch of flagged items with the citing words and the cited section's structure.</li>
     <li><b>Source re-check.</b> Claude compared the cited section in nine items against the downloaded e-Laws text, bypassing the parser. Seven are shown above. No human review.</li>
   </ol>
 <pre>python3 tools/elaws_fetch.py src/elaws all both
