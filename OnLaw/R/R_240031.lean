@@ -1,0 +1,52 @@
+import OnLaw.S.R_240031
+
+namespace OnLaw.R_240031
+
+def refs0 : List Ref := [
+  ⟨⟨s_3, "2", some 13⟩, ⟨OnLaw.R_240031.s_3, "1/1/i", some 2⟩⟩,
+  ⟨⟨s_3, "2", some 13⟩, ⟨OnLaw.R_240031.s_3, "1", some 0⟩⟩,
+  ⟨⟨s_4, "1/1/ii", some 3⟩, ⟨OnLaw.R_240031.s_4, "1/5", some 7⟩⟩,
+  ⟨⟨s_4, "1/1/ii", some 3⟩, ⟨OnLaw.R_240031.s_4, "1/1/i", some 2⟩⟩,
+  ⟨⟨s_4, "1/3", some 5⟩, ⟨OnLaw.R_240031.s_4, "1/1", some 1⟩⟩,
+  ⟨⟨s_4, "1/5", some 7⟩, ⟨OnLaw.R_240031.s_4, "1/1/ii", some 3⟩⟩,
+  ⟨⟨s_4, "1/8", some 10⟩, ⟨OnLaw.R_240031.s_4, "1/1", some 1⟩⟩,
+  ⟨⟨s_4, "1/8", some 10⟩, ⟨OnLaw.R_240031.s_4, "1/2", some 4⟩⟩,
+  ⟨⟨s_4, "1/8", some 10⟩, ⟨OnLaw.R_240031.s_4, "1/3", some 5⟩⟩,
+  ⟨⟨s_4, "1/8", some 10⟩, ⟨OnLaw.R_240031.s_4, "1/5", some 7⟩⟩,
+  ⟨⟨s_4, "2", some 13⟩, ⟨OnLaw.R_240031.s_4, "1/1/i", some 2⟩⟩,
+  ⟨⟨s_4, "2", some 13⟩, ⟨OnLaw.R_240031.s_4, "1", some 0⟩⟩,
+  ⟨⟨s_4, "3", some 14⟩, ⟨OnLaw.R_240031.s_4, "1/2", some 4⟩⟩,
+  ⟨⟨s_4, "3", some 14⟩, ⟨OnLaw.R_240031.s_4, "1", some 0⟩⟩,
+  ⟨⟨s_4, "4", some 15⟩, ⟨OnLaw.R_240031.s_4, "1/1", some 1⟩⟩,
+  ⟨⟨s_4, "4", some 15⟩, ⟨OnLaw.R_240031.s_4, "1/3", some 5⟩⟩,
+  ⟨⟨s_4, "4", some 15⟩, ⟨OnLaw.R_240031.s_4, "1/5", some 7⟩⟩,
+  ⟨⟨s_4, "4", some 15⟩, ⟨OnLaw.R_240031.s_4, "1", some 0⟩⟩,
+  ⟨⟨s_6, "1", some 0⟩, ⟨OnLaw.R_240031.s_6, "2", some 1⟩⟩,
+  ⟨⟨s_6, "1", some 0⟩, ⟨OnLaw.R_240031.s_4, "1", some 0⟩⟩,
+  ⟨⟨s_6, "1", some 0⟩, ⟨OnLaw.R_240031.s_4, "1/4", some 6⟩⟩,
+  ⟨⟨s_6, "2", some 1⟩, ⟨OnLaw.R_240031.s_6, "1", some 0⟩⟩,
+  ⟨⟨s_6, "3", some 2⟩, ⟨OnLaw.R_240031.s_6, "2", some 1⟩⟩,
+  ⟨⟨s_6, "4", some 3⟩, ⟨OnLaw.R_240031.s_6, "1", some 0⟩⟩,
+  ⟨⟨s_6, "5", some 4⟩, ⟨OnLaw.R_240031.s_6, "1", some 0⟩⟩,
+  ⟨⟨s_6, "5", some 4⟩, ⟨OnLaw.R_240031.s_3, "1/3", some 10⟩⟩,
+  ⟨⟨s_6, "5", some 4⟩, ⟨OnLaw.R_240031.s_3, "1", some 0⟩⟩,
+  ⟨⟨s_6, "6", some 5⟩, ⟨OnLaw.R_240031.s_6, "1", some 0⟩⟩,
+  ⟨⟨s_8, "1/2", some 2⟩, ⟨OnLaw.R_240031.s_4, "1/1", some 1⟩⟩,
+  ⟨⟨s_8, "1/2", some 2⟩, ⟨OnLaw.R_240031.s_4, "1", some 0⟩⟩,
+  ⟨⟨s_8, "1/3", some 3⟩, ⟨OnLaw.R_240031.s_8, "1/2", some 2⟩⟩,
+  ⟨⟨s_8, "2", some 5⟩, ⟨OnLaw.R_240031.s_8, "1/1", some 1⟩⟩,
+  ⟨⟨s_8, "2", some 5⟩, ⟨OnLaw.R_240031.s_8, "1/2", some 2⟩⟩,
+  ⟨⟨s_8, "2", some 5⟩, ⟨OnLaw.R_240031.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_8, "3/5", some 11⟩, ⟨OnLaw.R_240031.s_8, "1/1", some 1⟩⟩,
+  ⟨⟨s_8, "3/5", some 11⟩, ⟨OnLaw.R_240031.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_8, "3/6/i", some 13⟩, ⟨OnLaw.R_240031.s_8, "1/1", some 1⟩⟩,
+  ⟨⟨s_8, "3/6/i", some 13⟩, ⟨OnLaw.R_240031.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_8, "4", some 15⟩, ⟨OnLaw.R_240031.s_8, "1/1", some 1⟩⟩,
+  ⟨⟨s_8, "4", some 15⟩, ⟨OnLaw.R_240031.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_10, "3", some 7⟩, ⟨OnLaw.R_240031.s_10, "1/a", some 1⟩⟩,
+  ⟨⟨s_10, "3", some 7⟩, ⟨OnLaw.R_240031.s_10, "2/b", some 5⟩⟩,
+  ⟨⟨s_10, "4", some 8⟩, ⟨OnLaw.R_240031.s_10, "1/a", some 1⟩⟩,
+  ⟨⟨s_10, "4", some 8⟩, ⟨OnLaw.R_240031.s_10, "2/b", some 5⟩⟩]
+theorem refs0_ok : refs0.all Ref.ok = true := by decide +kernel
+
+end OnLaw.R_240031

@@ -1,0 +1,24 @@
+import OnLaw.Kernel.Basic
+
+/-! ZONING ORDER - CITY OF RICHMOND HILL, REGIONAL MUNICIPALITY OF YORK (regulation/220344). Generated from e-Laws by tools/gen_lean.py. Not an official version.
+© King's Printer for Ontario. -/
+
+namespace OnLaw.R_220344
+
+def s_1 : Sec := ⟨"1", "1", .inForce, [("", .inForce)], []⟩
+def s_2 : Sec := ⟨"2", "2", .inForce, [("", .inForce)], []⟩
+def s_3 : Sec := ⟨"3", "3", .inForce, [("", .inForce), ("1", .inForce), ("2", .inForce)], []⟩
+def s_4 : Sec := ⟨"4", "4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("2/j", .inForce), ("2/k", .inForce), ("2/l", .inForce), ("2/m", .inForce), ("2/n", .inForce), ("2/o", .inForce), ("2/p", .inForce), ("2/q", .inForce), ("2/r", .inForce), ("2/s", .inForce), ("2/t", .inForce), ("2/u", .inForce), ("2/v", .inForce), ("2/w", .inForce), ("2/x", .inForce), ("2/y", .inForce), ("2/z", .inForce), ("2/aa", .inForce), ("2/bb", .inForce), ("2/cc", .inForce), ("2/dd", .inForce), ("2/ee", .inForce), ("2/ff", .inForce), ("2/gg", .inForce), ("2/hh", .inForce), ("2/ii", .inForce), ("2/jj", .inForce), ("2/kk", .inForce), ("2/ll", .inForce), ("2/mm", .inForce), ("2/nn", .inForce), ("2/oo", .inForce), ("2/pp", .inForce), ("2/pp/i", .inForce), ("2/pp/ii", .inForce), ("2/qq", .inForce), ("3", .inForce)], []⟩
+def s_5 : Sec := ⟨"5", "5", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/1/i", .inForce), ("1/1/ii", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/4/i", .inForce), ("1/4/ii", .inForce), ("1/5", .inForce), ("1/5/i", .inForce), ("1/5/ii", .inForce), ("1/6", .inForce), ("1/7", .inForce), ("1/7/i", .inForce), ("1/7/ii", .inForce), ("1/8", .inForce), ("1/8/i", .inForce), ("1/8/ii", .inForce), ("1/8/iii", .inForce), ("1/9", .inForce), ("1/9/i", .inForce), ("1/9/ii", .inForce), ("1/10", .inForce), ("1/11", .inForce), ("1/11/i", .inForce), ("1/11/ii", .inForce), ("1/12", .inForce), ("1/12/i", .inForce), ("1/12/ii", .inForce), ("1/12/iii", .inForce), ("1/13", .inForce), ("1/13/i", .inForce), ("1/13/ii", .inForce), ("1/14", .inForce), ("1/14/i", .inForce), ("1/14/ii", .inForce), ("1/14/iii", .inForce), ("1/14/iv", .inForce), ("1/14/v", .inForce), ("1/14/vi", .inForce), ("1/14/vii", .inForce), ("1/14/viii", .inForce), ("1/14/ix", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/4", .inForce), ("2/5", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("3/4", .inForce), ("3/5", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/3", .inForce), ("4/4", .inForce), ("4/5", .inForce), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/3", .inForce), ("5/4", .inForce), ("5/5", .inForce), ("6", .inForce), ("6/1", .inForce), ("6/2", .inForce), ("6/3", .inForce), ("6/4", .inForce), ("6/5", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("7/3", .inForce), ("7/4", .inForce), ("7/5", .inForce), ("8", .inForce), ("8/1", .inForce), ("8/2", .inForce), ("8/3", .inForce), ("8/4", .inForce), ("8/5", .inForce), ("9", .inForce), ("9/1", .inForce), ("9/2", .inForce), ("9/3", .inForce), ("9/4", .inForce), ("9/5", .inForce), ("10", .inForce), ("10/1", .inForce), ("10/2", .inForce), ("10/3", .inForce), ("10/4", .inForce), ("10/5", .inForce), ("11", .inForce), ("11/1", .inForce), ("11/2", .inForce), ("11/3", .inForce), ("11/4", .inForce), ("11/5", .inForce), ("12", .inForce), ("12/1", .inForce), ("12/2", .inForce), ("12/3", .inForce), ("12/4", .inForce), ("12/5", .inForce), ("13", .inForce), ("13/1", .inForce), ("13/2", .inForce), ("13/3", .inForce), ("13/4", .inForce), ("13/5", .inForce), ("14", .inForce), ("14/1", .inForce), ("14/2", .inForce), ("14/3", .inForce), ("14/4", .inForce), ("14/5", .inForce), ("15", .inForce), ("15/1", .inForce), ("15/2", .inForce), ("15/3", .inForce), ("15/4", .inForce), ("15/5", .inForce), ("16", .inForce), ("16/1", .inForce), ("16/2", .inForce), ("16/3", .inForce), ("16/4", .inForce), ("16/5", .inForce), ("17", .inForce)], []⟩
+def s_6 : Sec := ⟨"6", "6", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)], []⟩
+def s_7 : Sec := ⟨"7", "7", .inForce, [("", .inForce)], []⟩
+def s_8 : Sec := ⟨"8", "8", .inForce, [("", .inForce)], []⟩
+def s_9 : Sec := ⟨"9", "9", .inForce, [("", .inForce)], []⟩
+def s_10 : Sec := ⟨"10", "10", .inForce, [("", .inForce)], []⟩
+def s_11 : Sec := ⟨"11", "11", .inForce, [("", .inForce)], []⟩
+def s_12 : Sec := ⟨"12", "12", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)], []⟩
+def s_13 : Sec := ⟨"13", "13", .omitted, [("", .omitted)], []⟩
+
+def index : List Sec := [s_1, s_2, s_3, s_4, s_5, s_6, s_7, s_8, s_9, s_10, s_11, s_12, s_13]
+
+end OnLaw.R_220344

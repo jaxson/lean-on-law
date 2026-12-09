@@ -1,0 +1,111 @@
+import OnLaw.Kernel.Basic
+
+/-! GENERAL (regulation/970244). Generated from e-Laws by tools/gen_lean.py. Not an official version.
+© King's Printer for Ontario. -/
+
+namespace OnLaw.R_970244
+
+def s_0_1 : Sec := ⟨"0.1", "0.1", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce)], []⟩
+def s_0_2 : Sec := ⟨"0.2", "0.2", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("4", .inForce), ("5", .inForce)], []⟩
+def s_0_3 : Sec := ⟨"0.3", "0.3", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("2", .inForce), ("3", .inForce)], []⟩
+def s_0_4 : Sec := ⟨"0.4", "0.4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/i", .inForce), ("1/b/ii", .inForce), ("1/b/iii", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/3", .inForce), ("4/4", .inForce), ("4/5", .inForce), ("4/6", .inForce), ("4/7", .inForce), ("5", .inForce), ("6", .inForce), ("6/1", .inForce), ("6/2", .inForce), ("6/3", .inForce), ("6/4", .inForce), ("6/5", .inForce), ("7", .inForce)], []⟩
+def s_0_5 : Sec := ⟨"0.5", "0.5", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("7/3", .inForce), ("7/4", .inForce), ("7/5", .inForce), ("7/6", .inForce), ("8", .inForce), ("8/1", .inForce), ("8/2", .inForce), ("8/3", .inForce), ("8/4", .inForce), ("8/5", .inForce), ("8/6", .inForce), ("8/7", .inForce), ("8/8", .inForce), ("9", .inForce), ("9/1", .inForce), ("9/2", .inForce), ("9/3", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("13/1", .inForce), ("13/2", .inForce), ("13/3", .inForce), ("13/4", .inForce), ("13/5", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce), ("16/a", .inForce), ("16/b", .inForce), ("16/c", .inForce), ("16/d", .inForce)], []⟩
+def s_0_6 : Sec := ⟨"0.6", "0.6", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_0_7 : Sec := ⟨"0.7", "0.7", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)], []⟩
+def s_0_8 : Sec := ⟨"0.8", "0.8", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_0_9 : Sec := ⟨"0.9", "0.9", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_0_10 : Sec := ⟨"0.10", "0.10", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_0_11 : Sec := ⟨"0.11", "0.11", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)], []⟩
+def s_0_12 : Sec := ⟨"0.12", "0.12", .inForce, [("1", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/4", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/3", .inForce), ("6", .inForce), ("6/1", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("8", .inForce), ("8/1", .inForce), ("9", .inForce)], []⟩
+def s_0_13 : Sec := ⟨"0.13", "0.13", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce), ("1/8", .inForce), ("1/9", .inForce), ("1/10", .inForce), ("1/10/i", .inForce), ("1/10/ii", .inForce), ("1/10/ii/A", .inForce), ("1/10/ii/B", .inForce), ("1/10/ii/C", .inForce), ("1/10/iii", .inForce), ("1/11", .inForce), ("1/12", .inForce), ("1/13", .inForce), ("1/13/i", .inForce), ("1/13/ii", .inForce), ("1/13/ii/A", .inForce), ("1/13/ii/B", .inForce), ("1/14", .inForce), ("1/15", .inForce), ("1/16", .inForce), ("1/17", .inForce), ("1/18", .inForce), ("1/19", .inForce), ("1/19/i", .inForce), ("1/19/ii", .inForce), ("1/20", .inForce), ("1/21", .inForce), ("1/22", .inForce), ("1/23", .inForce), ("1/24", .inForce), ("1/25", .inForce), ("1/26", .inForce), ("1/27", .inForce), ("1/28", .inForce), ("1/29", .inForce), ("1/30", .inForce), ("1/31", .inForce), ("1/32", .inForce), ("2", .repealed), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("5", .inForce)], []⟩
+def s_0_14 : Sec := ⟨"0.14", "0.14", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/1.1", .inForce), ("7/2", .inForce), ("7/3", .inForce), ("8", .inForce), ("8/1", .inForce), ("8/2", .inForce), ("8/3", .inForce), ("8/4", .inForce), ("8/5", .inForce), ("9", .inForce), ("9/a", .inForce), ("9/b", .inForce), ("9/c", .inForce), ("10", .inForce), ("11", .inForce), ("11/1", .inForce), ("11/2", .inForce), ("11/3", .inForce), ("11/4", .inForce), ("11/5", .inForce), ("11/6", .inForce)], []⟩
+def s_1 : Sec := ⟨"1", "1", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_1_1 : Sec := ⟨"1.1", "1.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce)], []⟩
+def s_1_2 : Sec := ⟨"1.2", "1.2", .inForce, [("", .inForce)], []⟩
+def s_1_3 : Sec := ⟨"1.3", "1.3", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_2 : Sec := ⟨"2", "2", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/a/i", .inForce), ("1/a/ii", .inForce), ("1/b", .inForce), ("1/b/i", .inForce), ("1/b/ii", .inForce), ("2", .repealed)], []⟩
+def s_2_1 : Sec := ⟨"2.1", "2.1", .inForce, [("", .inForce)], []⟩
+def s_2_2 : Sec := ⟨"2.2", "2.2", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/a/i", .inForce), ("1/a/ii", .inForce), ("1/b", .inForce), ("1/b/i", .inForce), ("1/b/ii", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/3/i", .inForce), ("2/3/ii", .inForce), ("2/4", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/2/i", .inForce), ("4/2/ii", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("5/d", .inForce), ("5/e", .inForce), ("5/f", .inForce), ("5/g", .inForce), ("5/h", .inForce), ("5/i", .inForce), ("5/j", .inForce), ("5/k", .inForce)], []⟩
+def s_3 : Sec := ⟨"3", "3", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("2", .inForce)], []⟩
+def s_4 : Sec := ⟨"4", "4", .inForce, [("1", .inForce), ("1.1", .inForce), ("1.1/a", .inForce), ("1.1/b", .inForce), ("2", .inForce), ("3", .inForce)], []⟩
+def s_4_1 : Sec := ⟨"4.1", "4.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("3/4", .inForce), ("3/5", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/2/i", .inForce), ("4/2/ii", .inForce), ("5", .inForce), ("6", .inForce)], []⟩
+def s_4_2 : Sec := ⟨"4.2", "4.2", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("3", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("5", .inForce), ("6", .inForce)], []⟩
+def s_4_3 : Sec := ⟨"4.3", "4.3", .inForce, [("", .inForce)], []⟩
+def s_5 : Sec := ⟨"5", "5", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce)], []⟩
+def s_6 : Sec := ⟨"6", "6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)], []⟩
+def s_7 : Sec := ⟨"7", "7", .repealed, [("", .repealed)], []⟩
+def s_7_1 : Sec := ⟨"7.1", "7.1", .repealed, [("", .repealed)], []⟩
+def s_7_2 : Sec := ⟨"7.2", "7.2", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/3/i", .inForce), ("1/3/ii", .inForce), ("1/3/iii", .inForce), ("1/3/iv", .inForce), ("1/4", .inForce), ("1/4/i", .inForce), ("1/4/ii", .inForce), ("1/4/iii", .inForce), ("1/4/iv", .inForce), ("1/5", .inForce), ("1/5/i", .inForce), ("1/5/ii", .inForce), ("1/5/iii", .inForce), ("1/6", .inForce), ("1/6/i", .inForce), ("1/6/ii", .inForce), ("1/6/iii", .inForce), ("1/6/iv", .inForce), ("1/7", .inForce), ("1/7/i", .inForce), ("1/7/ii", .inForce), ("1/7/iii", .inForce), ("1/7/iv", .inForce), ("1/7/v", .inForce), ("1/7/v/A", .inForce), ("1/7/v/B", .inForce), ("1/7/v/C", .inForce), ("1/7/v/D", .inForce), ("1/8", .inForce), ("1/8/i", .inForce), ("1/8/ii", .inForce), ("1/8/iii", .inForce), ("1/9", .inForce), ("1/9/i", .inForce), ("1/9/ii", .inForce), ("1/9/iii", .inForce), ("1/9/iv", .inForce), ("1/9/v", .inForce), ("1/9/vi", .inForce), ("1/10", .inForce), ("1/10/i", .inForce), ("1/10/ii", .inForce), ("1/10/iii", .inForce), ("1/10/iv", .inForce), ("1/10/v", .inForce), ("1/10/vi", .inForce), ("1/10/vii", .inForce), ("1/11", .inForce), ("1/11/i", .inForce), ("1/11/ii", .inForce), ("1/11/iii", .inForce), ("1/11/iv", .inForce), ("1/11/v", .inForce), ("1/11/vi", .inForce), ("1/12", .inForce), ("1.1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/c/i", .inForce), ("2/c/ii", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("3", .inForce), ("4", .inForce)], []⟩
+def s_7_3 : Sec := ⟨"7.3", "7.3", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce)], []⟩
+def s_7_4 : Sec := ⟨"7.4", "7.4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)], []⟩
+def s_7_5 : Sec := ⟨"7.5", "7.5", .inForce, [("", .inForce)], []⟩
+def s_7_6 : Sec := ⟨"7.6", "7.6", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_7_7 : Sec := ⟨"7.7", "7.7", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce)], []⟩
+def s_7_8 : Sec := ⟨"7.8", "7.8", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/b/i", .inForce), ("2/b/ii", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/e/i", .inForce), ("3/e/ii", .inForce), ("3/e/iii", .inForce), ("3/f", .inForce), ("3/f/i", .inForce), ("3/f/ii", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("6", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("7/2/i", .inForce), ("7/2/ii", .inForce), ("7/3", .inForce), ("7/4", .inForce), ("7/4/i", .inForce), ("7/4/ii", .inForce), ("7/5", .inForce), ("7/5/i", .inForce), ("7/5/i/A", .inForce), ("7/5/i/B", .inForce), ("7/5/ii", .inForce), ("7/6", .inForce), ("7/7", .inForce), ("7/8", .inForce), ("7/8/i", .inForce), ("7/8/ii", .inForce), ("7/8/iii", .inForce), ("8", .inForce), ("8/1", .inForce), ("8/2", .inForce), ("9", .inForce), ("9/1", .inForce), ("9/2", .inForce), ("9/3", .inForce), ("10", .inForce), ("11", .inForce)], []⟩
+def s_8 : Sec := ⟨"8", "8", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_9 : Sec := ⟨"9", "9", .inForce, [("", .inForce)], []⟩
+def s_10 : Sec := ⟨"10", "10", .inForce, [("", .inForce), ("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)], []⟩
+def s_11 : Sec := ⟨"11", "11", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_12 : Sec := ⟨"12", "12", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_Sch1_1 : Sec := ⟨"Sch1:1", "1", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_Sch1_2 : Sec := ⟨"Sch1:2", "2", .inForce, [("", .inForce)], []⟩
+def s_Sch1_3 : Sec := ⟨"Sch1:3", "3", .inForce, [("", .inForce)], []⟩
+def s_Sch1_4 : Sec := ⟨"Sch1:4", "4", .inForce, [("", .inForce)], []⟩
+def s_Sch1_5 : Sec := ⟨"Sch1:5", "5", .inForce, [("", .inForce)], []⟩
+def s_Sch1_6 : Sec := ⟨"Sch1:6", "6", .inForce, [("", .inForce)], []⟩
+def s_Sch1_7 : Sec := ⟨"Sch1:7", "7", .inForce, [("", .inForce)], []⟩
+def s_Sch1_8 : Sec := ⟨"Sch1:8", "8", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_Sch1_9 : Sec := ⟨"Sch1:9", "9", .inForce, [("", .inForce)], []⟩
+def s_Sch1_10 : Sec := ⟨"Sch1:10", "10", .inForce, [("", .inForce)], []⟩
+def s_Sch1_11 : Sec := ⟨"Sch1:11", "11", .inForce, [("", .inForce)], []⟩
+def s_Sch1_12 : Sec := ⟨"Sch1:12", "12", .inForce, [("", .inForce)], []⟩
+def s_Sch1_13 : Sec := ⟨"Sch1:13", "13", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)], []⟩
+def s_Sch1_14 : Sec := ⟨"Sch1:14", "14", .inForce, [("", .inForce)], []⟩
+def s_Sch1_15 : Sec := ⟨"Sch1:15", "15", .inForce, [("", .inForce)], []⟩
+def s_Sch1_16 : Sec := ⟨"Sch1:16", "16", .inForce, [("", .inForce)], []⟩
+def s_Sch1_17 : Sec := ⟨"Sch1:17", "17", .inForce, [("", .inForce)], []⟩
+def s_Sch1_18 : Sec := ⟨"Sch1:18", "18", .inForce, [("", .inForce)], []⟩
+def s_Sch1_19 : Sec := ⟨"Sch1:19", "19", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_Sch1_20 : Sec := ⟨"Sch1:20", "20", .inForce, [("", .inForce)], []⟩
+def s_Sch1_21 : Sec := ⟨"Sch1:21", "21", .inForce, [("", .inForce)], []⟩
+def s_Sch1_22 : Sec := ⟨"Sch1:22", "22", .inForce, [("", .inForce)], []⟩
+def s_Sch1_23 : Sec := ⟨"Sch1:23", "23", .inForce, [("", .inForce)], []⟩
+def s_Sch1_24 : Sec := ⟨"Sch1:24", "24", .inForce, [("", .inForce)], []⟩
+def s_Sch1_25 : Sec := ⟨"Sch1:25", "25", .inForce, [("", .inForce)], []⟩
+def s_Sch1_26 : Sec := ⟨"Sch1:26", "26", .inForce, [("", .inForce)], []⟩
+def s_Sch1_27 : Sec := ⟨"Sch1:27", "27", .inForce, [("", .inForce)], []⟩
+def s_Sch1_28 : Sec := ⟨"Sch1:28", "28", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce)], []⟩
+def s_Sch1_29 : Sec := ⟨"Sch1:29", "29", .inForce, [("", .inForce)], []⟩
+def s_Sch1_30 : Sec := ⟨"Sch1:30", "30", .inForce, [("", .inForce)], []⟩
+def s_Sch1_31 : Sec := ⟨"Sch1:31", "31", .inForce, [("", .inForce)], []⟩
+def s_Sch1_32 : Sec := ⟨"Sch1:32", "32", .inForce, [("", .inForce)], []⟩
+def s_Sch1_33 : Sec := ⟨"Sch1:33", "33", .inForce, [("", .inForce)], []⟩
+def s_Sch1_34 : Sec := ⟨"Sch1:34", "34", .inForce, [("", .inForce)], []⟩
+def s_Sch1_35 : Sec := ⟨"Sch1:35", "35", .inForce, [("", .inForce)], []⟩
+def s_Sch1_36 : Sec := ⟨"Sch1:36", "36", .inForce, [("", .inForce)], []⟩
+def s_Sch1_37 : Sec := ⟨"Sch1:37", "37", .inForce, [("", .inForce)], []⟩
+def s_Sch1_38 : Sec := ⟨"Sch1:38", "38", .inForce, [("", .inForce)], []⟩
+def s_Sch2_1 : Sec := ⟨"Sch2:1", "1", .inForce, [("", .inForce)], []⟩
+def s_Sch2_2 : Sec := ⟨"Sch2:2", "2", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce)], []⟩
+def s_Sch2_3 : Sec := ⟨"Sch2:3", "3", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)], []⟩
+def s_Sch2_4 : Sec := ⟨"Sch2:4", "4", .inForce, [("", .inForce)], []⟩
+def s_Sch2_5 : Sec := ⟨"Sch2:5", "5", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce)], []⟩
+def s_Sch2_6 : Sec := ⟨"Sch2:6", "6", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_Sch3_1 : Sec := ⟨"Sch3:1", "1", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_Sch4_1 : Sec := ⟨"Sch4:1", "1", .inForce, [("", .inForce)], []⟩
+def s_Sch4_2 : Sec := ⟨"Sch4:2", "2", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce)], []⟩
+def s_Sch4_3 : Sec := ⟨"Sch4:3", "3", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_Sch4_4 : Sec := ⟨"Sch4:4", "4", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)], []⟩
+def s_Sch4_5 : Sec := ⟨"Sch4:5", "5", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce)], []⟩
+def s_Sch4_6 : Sec := ⟨"Sch4:6", "6", .inForce, [("", .inForce)], []⟩
+def s_Sch4_7 : Sec := ⟨"Sch4:7", "7", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)], []⟩
+def s_Sch4_8 : Sec := ⟨"Sch4:8", "8", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)], []⟩
+def s_Sch4_9 : Sec := ⟨"Sch4:9", "9", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce)], []⟩
+def s_Sch4_10 : Sec := ⟨"Sch4:10", "10", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)], []⟩
+def s_Sch4_11 : Sec := ⟨"Sch4:11", "11", .inForce, [("", .inForce)], []⟩
+def s_Sch4_12 : Sec := ⟨"Sch4:12", "12", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)], []⟩
+def s_Sch4_13 : Sec := ⟨"Sch4:13", "13", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)], []⟩
+
+def index : List Sec := [s_0_1, s_0_2, s_0_3, s_0_4, s_0_5, s_0_6, s_0_7, s_0_8, s_0_9, s_0_10, s_0_11, s_0_12, s_0_13, s_0_14, s_1, s_1_1, s_1_2, s_1_3, s_2, s_2_1, s_2_2, s_3, s_4, s_4_1, s_4_2, s_4_3, s_5, s_6, s_7, s_7_1, s_7_2, s_7_3, s_7_4, s_7_5, s_7_6, s_7_7, s_7_8, s_8, s_9, s_10, s_11, s_12, s_Sch1_1, s_Sch1_2, s_Sch1_3, s_Sch1_4, s_Sch1_5, s_Sch1_6, s_Sch1_7, s_Sch1_8, s_Sch1_9, s_Sch1_10, s_Sch1_11, s_Sch1_12, s_Sch1_13, s_Sch1_14, s_Sch1_15, s_Sch1_16, s_Sch1_17, s_Sch1_18, s_Sch1_19, s_Sch1_20, s_Sch1_21, s_Sch1_22, s_Sch1_23, s_Sch1_24, s_Sch1_25, s_Sch1_26, s_Sch1_27, s_Sch1_28, s_Sch1_29, s_Sch1_30, s_Sch1_31, s_Sch1_32, s_Sch1_33, s_Sch1_34, s_Sch1_35, s_Sch1_36, s_Sch1_37, s_Sch1_38, s_Sch2_1, s_Sch2_2, s_Sch2_3, s_Sch2_4, s_Sch2_5, s_Sch2_6, s_Sch3_1, s_Sch4_1, s_Sch4_2, s_Sch4_3, s_Sch4_4, s_Sch4_5, s_Sch4_6, s_Sch4_7, s_Sch4_8, s_Sch4_9, s_Sch4_10, s_Sch4_11, s_Sch4_12, s_Sch4_13]
+
+end OnLaw.R_970244

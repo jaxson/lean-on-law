@@ -1,0 +1,151 @@
+import OnLaw.S.R_240256
+import OnLaw.S.R_940275
+import OnLaw.S.R_960107
+import OnLaw.S.S_17m25
+import OnLaw.S.S_21p27
+import OnLaw.S.S_91a19
+import OnLaw.S.S_91c20
+import OnLaw.S.S_91d22
+import OnLaw.S.S_91d24
+import OnLaw.S.S_91d25
+import OnLaw.S.S_91m28
+import OnLaw.S.S_91m30
+import OnLaw.S.S_91m31
+import OnLaw.S.S_91n32
+import OnLaw.S.S_91o33
+import OnLaw.S.S_91o34
+import OnLaw.S.S_91o35
+import OnLaw.S.S_91p36
+import OnLaw.S.S_91p37
+import OnLaw.S.S_91r18
+import OnLaw.S.S_91r39
+
+namespace OnLaw.R_960107
+
+def refs0 : List Ref := [
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91a19.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91a19.s_8, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91c20.s_10, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91c20.s_10, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91d22.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91d22.s_9, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91d24.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91d24.s_9, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91d25.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91d25.s_8, "3", some 2⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91m28.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91m28.s_9, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_17m25.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_17m25.s_9, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91m31.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91m31.s_8, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91o33.s_7, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91o33.s_7, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91o34.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91o34.s_9, "3", some 2⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91o35.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91o35.s_9, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91p36.s_10, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91p36.s_10, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91m30.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91m30.s_9, "3", some 2⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91p37.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91p37.s_8, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_21p27.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_21p27.s_8, "2", some 1⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91n32.s_11, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91n32.s_11, "5", some 5⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91r39.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_0_1, "", none⟩, ⟨OnLaw.S_91r39.s_9, "2", some 1⟩⟩,
+  ⟨⟨s_1, "", none⟩, ⟨OnLaw.S_91r18.s_27, "2/7", some 17⟩⟩,
+  ⟨⟨s_1, "", none⟩, ⟨OnLaw.S_91r18.s_27, "2", some 3⟩⟩,
+  ⟨⟨s_1_1, "1", some 0⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_1_1, "2", some 1⟩, ⟨OnLaw.R_960107.s_1_1, "1", some 0⟩⟩,
+  ⟨⟨s_1_1, "3", some 2⟩, ⟨OnLaw.R_960107.s_1_1, "1", some 0⟩⟩,
+  ⟨⟨s_1_1, "3/1", some 3⟩, ⟨OnLaw.R_240256.s_53, "4", some 4⟩⟩,
+  ⟨⟨s_1_1, "3/1", some 3⟩, ⟨OnLaw.R_240256.s_53, "", none⟩⟩,
+  ⟨⟨s_1_3, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_1_3, "", none⟩, ⟨OnLaw.S_91m30.s_4, "", none⟩⟩,
+  ⟨⟨s_1_4, "1", some 0⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_1_4, "1", some 0⟩, ⟨OnLaw.S_91n32.s_4_1, "", none⟩⟩,
+  ⟨⟨s_1_4, "2", some 1⟩, ⟨OnLaw.R_960107.s_1_4, "3", some 2⟩⟩,
+  ⟨⟨s_1_4, "2", some 1⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_1_4, "2", some 1⟩, ⟨OnLaw.S_91n32.s_5_1, "", none⟩⟩,
+  ⟨⟨s_1_4, "3", some 2⟩, ⟨OnLaw.R_960107.s_1_4, "2", some 1⟩⟩,
+  ⟨⟨s_1_4, "3/1", some 3⟩, ⟨OnLaw.R_940275.s_17, "1/3/iv", some 7⟩⟩,
+  ⟨⟨s_1_4, "3/1", some 3⟩, ⟨OnLaw.R_940275.s_17, "1", some 0⟩⟩,
+  ⟨⟨s_1_4, "4", some 4⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_1_4, "4", some 4⟩, ⟨OnLaw.S_91n32.s_4, "", none⟩⟩,
+  ⟨⟨s_2, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_2, "", none⟩, ⟨OnLaw.S_91d22.s_4, "1", some 1⟩⟩,
+  ⟨⟨s_2, "", none⟩, ⟨OnLaw.S_91d22.s_4, "2", some 2⟩⟩,
+  ⟨⟨s_2, "", none⟩, ⟨OnLaw.S_91d22.s_4, "", none⟩⟩,
+  ⟨⟨s_3, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_4, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_4, "", none⟩, ⟨OnLaw.S_17m25.s_4, "1", some 1⟩⟩,
+  ⟨⟨s_4, "", none⟩, ⟨OnLaw.S_17m25.s_4, "4", some 8⟩⟩,
+  ⟨⟨s_4, "", none⟩, ⟨OnLaw.S_17m25.s_4, "", none⟩⟩,
+  ⟨⟨s_5, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_5, "", none⟩, ⟨OnLaw.S_91m31.s_4, "11", some 11⟩⟩,
+  ⟨⟨s_5, "", none⟩, ⟨OnLaw.S_91m31.s_4, "", none⟩⟩,
+  ⟨⟨s_6, "1", some 0⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_6, "1", some 0⟩, ⟨OnLaw.S_91n32.s_4_1, "", none⟩⟩,
+  ⟨⟨s_6, "2", some 3⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_6, "2", some 3⟩, ⟨OnLaw.S_91n32.s_4, "", none⟩⟩,
+  ⟨⟨s_6, "3", some 6⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_6, "4", some 9⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7, "", none⟩, ⟨OnLaw.R_240256.s_50, "1", some 0⟩⟩,
+  ⟨⟨s_7_1, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_2, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_2, "", none⟩, ⟨OnLaw.S_91r39.s_4, "1", some 1⟩⟩,
+  ⟨⟨s_7_2, "", none⟩, ⟨OnLaw.S_91r39.s_4, "2", some 2⟩⟩,
+  ⟨⟨s_7_2, "", none⟩, ⟨OnLaw.S_91r39.s_4, "4", some 4⟩⟩,
+  ⟨⟨s_7_2, "", none⟩, ⟨OnLaw.S_91r39.s_4, "", none⟩⟩,
+  ⟨⟨s_7_3, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_3, "", none⟩, ⟨OnLaw.R_960107.s_1, "1", some 1⟩⟩,
+  ⟨⟨s_7_3, "", none⟩, ⟨OnLaw.R_960107.s_1, "", none⟩⟩,
+  ⟨⟨s_7_4, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_5, "1", some 0⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_5, "2", some 1⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_6, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_7, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_8, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_9, "1", some 0⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_9, "1", some 0⟩, ⟨OnLaw.R_960107.s_7_9, "4", some 6⟩⟩,
+  ⟨⟨s_7_9, "2", some 1⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_9, "2", some 1⟩, ⟨OnLaw.R_960107.s_7_9, "4", some 6⟩⟩,
+  ⟨⟨s_7_9, "3", some 2⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_9, "3", some 2⟩, ⟨OnLaw.R_960107.s_7_9, "4", some 6⟩⟩,
+  ⟨⟨s_7_9, "4", some 6⟩, ⟨OnLaw.R_960107.s_7_9, "1", some 0⟩⟩,
+  ⟨⟨s_7_9, "4", some 6⟩, ⟨OnLaw.R_960107.s_7_9, "3", some 2⟩⟩,
+  ⟨⟨s_7_9, "4/1/ii", some 9⟩, ⟨OnLaw.R_960107.s_7_9, "4/1/i", some 8⟩⟩,
+  ⟨⟨s_7_9, "4/4/iii", some 18⟩, ⟨OnLaw.R_960107.s_7_9, "4/4/ii", some 17⟩⟩,
+  ⟨⟨s_7_9, "4/4/iv", some 19⟩, ⟨OnLaw.R_960107.s_7_9, "4/4/ii", some 17⟩⟩,
+  ⟨⟨s_7_10, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_10, "", none⟩, ⟨OnLaw.R_960107.s_1, "3", some 13⟩⟩,
+  ⟨⟨s_7_10, "", none⟩, ⟨OnLaw.R_960107.s_1, "", none⟩⟩,
+  ⟨⟨s_7_11, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_12, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_13, "1", some 0⟩, ⟨OnLaw.R_960107.s_7_13, "2", some 13⟩⟩,
+  ⟨⟨s_7_13, "1", some 0⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_13, "2", some 13⟩, ⟨OnLaw.R_960107.s_7_13, "1", some 0⟩⟩,
+  ⟨⟨s_7_14, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_15, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_7_16, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_8, "2", some 1⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_8, "3", some 2⟩, ⟨OnLaw.R_960107.s_8, "2", some 1⟩⟩,
+  ⟨⟨s_8, "3", some 2⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_8, "5", some 4⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_8, "6", some 5⟩, ⟨OnLaw.R_960107.s_8, "5", some 4⟩⟩,
+  ⟨⟨s_9, "1", some 0⟩, ⟨OnLaw.R_960107.s_9, "2", some 1⟩⟩,
+  ⟨⟨s_9, "1", some 0⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_9, "2", some 1⟩, ⟨OnLaw.R_960107.s_9, "1", some 0⟩⟩,
+  ⟨⟨s_10, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_10, "", none⟩, ⟨OnLaw.S_91r18.s_30, "1", some 0⟩⟩,
+  ⟨⟨s_11, "1", some 0⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_12, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩,
+  ⟨⟨s_13, "", none⟩, ⟨OnLaw.S_91r18.s_27, "1", some 0⟩⟩]
+theorem refs0_ok : refs0.all Ref.ok = true := by decide +kernel
+
+end OnLaw.R_960107

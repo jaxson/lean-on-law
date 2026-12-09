@@ -1,0 +1,29 @@
+import OnLaw.Kernel.Basic
+
+/-! TAX MATTERS - RATES FOR SCHOOL PURPOSES (regulation/980400). Generated from e-Laws by tools/gen_lean.py. Not an official version.
+© King's Printer for Ontario. -/
+
+namespace OnLaw.R_980400
+
+def s_1 : Sec := ⟨"1", "1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .repealed), ("5", .repealed)], []⟩
+def s_2 : Sec := ⟨"2", "2", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .repealed), ("8", .repealed)], []⟩
+def s_2_1 : Sec := ⟨"2.1", "2.1", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_3 : Sec := ⟨"3", "3", .inForce, [("1", .inForce), ("2", .inForce), ("2.1", .repealed), ("2.3", .repealed), ("3", .inForce), ("3.1", .inForce), ("3.2", .inForce), ("3.2/a", .inForce), ("3.2/b", .inForce), ("4", .inForce)], []⟩
+def s_4 : Sec := ⟨"4", "4", .repealed, [("", .repealed)], []⟩
+def s_6 : Sec := ⟨"6", "6", .repealed, [("", .repealed)], []⟩
+def s_7 : Sec := ⟨"7", "7", .repealed, [("", .repealed)], []⟩
+def s_9 : Sec := ⟨"9", "9", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("3/4", .inForce), ("3/5", .repealed), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/3", .inForce), ("4/4", .inForce), ("4/5", .inForce), ("4/6", .repealed), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/3", .repealed), ("6", .inForce), ("7", .inForce)], []⟩
+def s_9_1 : Sec := ⟨"9.1", "9.1", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/1/i", .inForce), ("1/1/ii", .inForce), ("1/2", .inForce), ("1/2/i", .inForce), ("1/2/ii", .inForce), ("1/2/iii", .inForce), ("1/2/iv", .inForce), ("1/2/v", .inForce), ("1/3", .inForce), ("2", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("3/4", .inForce), ("3/5", .inForce), ("3/6", .repealed), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/3", .inForce), ("4/4", .inForce), ("4/5", .inForce), ("4/6", .repealed), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/3", .repealed), ("5.1", .inForce), ("6", .inForce)], []⟩
+def s_9_2 : Sec := ⟨"9.2", "9.2", .repealed, [("", .repealed)], []⟩
+def s_10 : Sec := ⟨"10", "10", .inForce, [("1", .inForce), ("2", .inForce)], []⟩
+def s_11 : Sec := ⟨"11", "11", .inForce, [("1", .repealed), ("3", .inForce), ("4", .repealed)], []⟩
+def s_12 : Sec := ⟨"12", "12", .inForce, [("1", .repealed), ("3", .inForce)], []⟩
+def s_12_1 : Sec := ⟨"12.1", "12.1", .inForce, [("", .inForce)], []⟩
+def s_13 : Sec := ⟨"13", "13", .inForce, [("", .inForce), ("1", .inForce), ("2", .inForce)], []⟩
+def s_14 : Sec := ⟨"14", "14", .repealed, [("", .repealed)], []⟩
+def s_15 : Sec := ⟨"15", "15", .repealed, [("", .repealed)], []⟩
+def s_16 : Sec := ⟨"16", "16", .repealed, [("", .repealed)], []⟩
+
+def index : List Sec := [s_1, s_2, s_2_1, s_3, s_4, s_6, s_7, s_9, s_9_1, s_9_2, s_10, s_11, s_12, s_12_1, s_13, s_14, s_15, s_16]
+
+end OnLaw.R_980400

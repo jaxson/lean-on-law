@@ -1,0 +1,16 @@
+import OnLaw.Kernel.Basic
+
+/-! PATIENT RELATIONS PROCESS (regulation/150188). Generated from e-Laws by tools/gen_lean.py. Not an official version.
+© King's Printer for Ontario. -/
+
+namespace OnLaw.R_150188
+
+def s_1 : Sec := ⟨"1", "1", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .repealed), ("2/b", .inForce), ("2/c", .inForce)], []⟩
+def s_2 : Sec := ⟨"2", "2", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/d/i", .inForce), ("3/d/ii", .inForce)], []⟩
+def s_3 : Sec := ⟨"3", "3", .inForce, [("", .inForce), ("a", .inForce), ("b", .inForce)], []⟩
+def s_4 : Sec := ⟨"4", "4", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)], []⟩
+def s_5 : Sec := ⟨"5", "5", .omitted, [("", .omitted)], []⟩
+
+def index : List Sec := [s_1, s_2, s_3, s_4, s_5]
+
+end OnLaw.R_150188

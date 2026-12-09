@@ -1,0 +1,227 @@
+<title>Ontario Citation Audit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column, like a statute page. Citations in mono, set off by a margin rule. */
+:root {
+  --bg: #fbfcfc; --surface: #f1f5f5; --fg: #14211f; --muted: #55676a; --rule: #d5dfdf;
+  --accent: #0b6b5d; --accent-soft: #dcefeb; --warn: #8a5a00; --warn-soft: #fbf0d6;
+  --c-fault: #0b6b5d; --c-intended: #7d95a6; --c-misread: #c2ccd0; --c-split: #d9b45a;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: Inter, "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1716; --surface: #172322; --fg: #e6eeec; --muted: #9db0b0; --rule: #2a3a39;
+  --accent: #5fc9b6; --accent-soft: #153630; --warn: #e7bd62; --warn-soft: #33280f;
+  --c-fault: #5fc9b6; --c-intended: #6f8a9c; --c-misread: #3a4a4c; --c-split: #b8923c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1716; --surface: #172322; --fg: #e6eeec; --muted: #9db0b0; --rule: #2a3a39;
+  --accent: #5fc9b6; --accent-soft: #153630; --warn: #e7bd62; --warn-soft: #33280f;
+  --c-fault: #5fc9b6; --c-intended: #6f8a9c; --c-misread: #3a4a4c; --c-split: #b8923c; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 2.5rem 4rem; }
+main { max-width: 44rem; margin: 0 auto; display: flex; flex-direction: column; gap: 2.75rem; }
+section { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: 2.1rem; font-weight: 600; letter-spacing: -0.01em; }
+h2 { font-size: 1.35rem; font-weight: 600; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1rem; font-weight: 600; }
+p, ul, ol { margin: 0; }
+ul, ol { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kicker { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.1rem; }
+.muted { color: var(--muted); }
+.small { font-size: 0.88rem; }
+.note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 0.9rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.figs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.fig { display: flex; flex-direction: column; gap: 0.15rem; }
+.fig b { font-family: var(--display); font-size: 1.7rem; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.fig.main b { color: var(--accent); }
+.fig span { font-size: 0.85rem; color: var(--muted); }
+@media (max-width: 560px) { .figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.7rem; } }
+.bar { display: flex; height: 2.25rem; width: 100%; border-radius: 3px; overflow: hidden; }
+.bar div { height: 100%; }
+.legend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 1.25rem; font-size: 0.9rem; }
+.legend div { display: flex; gap: 0.5rem; align-items: baseline; }
+.sw { width: 0.75rem; height: 0.75rem; border-radius: 2px; flex: none; transform: translateY(1px); }
+.legend b { font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) { .legend { grid-template-columns: 1fr; } }
+.tw { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.75rem 0.55rem 0; border-bottom: 1px solid var(--rule); }
+th { font-family: var(--mono); font-size: 0.74rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-right: 0; }
+.ex { border-left: 2px solid var(--accent); padding-left: 1rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.ex .cite { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); }
+.ex q { quotes: "“" "”"; }
+code, .mono { font-family: var(--mono); font-size: 0.86em; }
+pre { background: var(--surface); padding: 0.9rem 1rem; overflow-x: auto; font-family: var(--mono); font-size: 0.82rem; margin: 0; line-height: 1.55; }
+footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; }
+</style>
+
+<main>
+<header style="display:flex;flex-direction:column;gap:0.9rem">
+  <div class="kicker">An experiment in Lean 4 · e-Laws current to 27 November 2026 · run 9 December 2026</div>
+  <h1>Ontario Citation Audit</h1>
+  <p class="lede">This experiment used AI and the Lean 4 proof checker to read every cross-reference in Ontario's statutes and regulations in force and check where each one points. All of the work was done by AI. Every lookup was machine-checked in Lean. Of 203,950 that resolve, most land on a provision that exists and is in force. 412 do not, by the judgment of two independent readings.</p>
+  <p>This is a citation audit. It is not a formalization of Ontario law, and the number is not a count of legal errors. The section below says why, and credits the people who made that argument.</p>
+  <p class="muted small">An AI experiment run by Jaxson Khan. Claude wrote the code, did the readings and re-checks, and drafted this page. No person reviewed the findings. Code and data: <a href="https://github.com/jaxson/lean-on-law">github.com/jaxson/lean-on-law</a>.</p>
+</header>
+
+<section aria-label="Figures">
+  <div class="figs">
+    <div class="fig"><b>3,084</b><span>statutes and regulations in force</span></div>
+    <div class="fig"><b>203,950</b><span>citations resolved to a provision in force</span></div>
+    <div class="fig"><b>1,390</b><span>citations flagged by script</span></div>
+    <div class="fig main"><b>412</b><span>confirmed by both readers</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Read this first: what the method can and cannot show</h2>
+  <p>This experiment started from <a href="https://x.com/richardsondx">@richardsondx</a>'s work. It copies the method of <a href="https://github.com/andrewkoumoudjian/lean-qc-law">Andrew Koumoudjian's Quebec project</a>, which follows <a href="https://github.com/lexifina/lean-us-law">Lexifina's work on US federal law</a> (<a href="https://x.com/lexifina">@lexifina</a>). <a href="https://x.com/harleyf/status/2130641133063840215">Harley's post</a> celebrates this line of work. These projects describe law "formalized in Lean". That claim has been criticized, and the criticism is right. The Ontario version was run with it in view.</p>
+  <p>Credit for the critique goes to <a href="https://x.com/mmaaz_98/status/2130481716825579639">Maaz</a>, whose points are summarized below, and to <a href="https://michaelbommarito.com/blog/compiling-the-law/">Michael Bommarito's "Compiling the law"</a>, which documents the same problems in the US repository.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Criticism</th><th>Does it apply here?</th><th>What I did about it</th></tr></thead>
+    <tbody>
+    <tr><td>The law is stored as structs of strings. Nothing about its meaning is encoded.</td><td>Yes.</td><td>Stated plainly. A section here is a number, a status and a list of subdivision labels. No rule, duty or amount is modelled.</td></tr>
+    <tr><td>Lean only proves basic structural checks. Python dataclasses and assertions give the same result.</td><td>Yes.</td><td>The Python check runs first and does the work. Lean re-checks each lookup as a second, independent checker. It caught 130 places where the script was too lenient. That is all it adds.</td></tr>
+    <tr><td>The errors are found by scripts and model readings, then credited to Lean.</td><td>Yes, that is how the findings are made.</td><td>Each number on this page is labelled by how it was produced: script, official record, model reading, or an AI re-check against the source text.</td></tr>
+    <tr><td>Some "proofs" are trivial, such as checking that an evidence string is not empty.</td><td>It did in the first draft.</td><td>Removed. Nothing that rests on a reading or a table carries a theorem.</td></tr>
+    <tr><td>Some reported contradictions are not contradictions. Two lower bounds, such as "not within 5 days" and "not within 24 hours", can both hold.</td><td>Not tested.</td><td>No claim is made that two rules conflict. This audit only asks whether a cited provision exists and is in force.</td></tr>
+    <tr><td>Counts of flagged items are presented as counts of errors.</td><td>The risk is real.</td><td>The funnel below shows all 1,390 flagged items and what the readers made of them. A third were the script's own misreadings.</td></tr>
+    </tbody>
+  </table></div>
+  <p>On Bommarito's five levels, this work sits at level 1: a citation graph. Rules you can execute and test are level 3. Nobody has done that for Ontario, and this does not.</p>
+</section>
+
+<section>
+  <h2>Where Lean comes in</h2>
+  <p>Lean 4 is a proof checker used in mathematics and software verification. Here it holds the structure of all 3,084 texts as data: 70,166 sections, each with its status and its subdivisions. Every citation is a statement that Lean's kernel must accept.</p>
+  <div class="figs">
+    <div class="fig"><b>198,760</b><span>citations proved to name a provision that exists and is in force</span></div>
+    <div class="fig"><b>1,390</b><span>flagged citations with a proof that the target is missing or repealed</span></div>
+    <div class="fig"><b>4,709</b><span>Lean modules built</span></div>
+    <div class="fig"><b>0</b><span>failed proofs, no <span class="mono">sorry</span>, no added axioms</span></div>
+  </div>
+  <p>What that buys: the result does not rest on trusting one script. A second checker with a very small trusted core has to agree on every one of the 200,150 lookups, and when it did not agree with the script on 130 of them, the script was wrong. What it does not buy is stated in the table above. Lean checks that a cited place is in the structure. It does not check that the structure was parsed correctly, and it knows nothing about what a provision means.</p>
+</section>
+
+<section>
+  <h2>From 1,390 flagged citations to 412</h2>
+  <p>A script flagged a citation when the provision it names is missing, is repealed, or sits one level below where the citation puts it. Two model readers then judged each flagged item separately, without seeing each other's answer. They agreed on 93.2% of items. An item counts only when both said it is a live citation of a dead or missing provision.</p>
+  <div class="bar" role="img" aria-label="Of 1,390 flagged citations: 412 confirmed by both readers, 355 intended, 473 script misreadings, 150 split or unsure">
+    <div style="width:29.6%;background:var(--c-fault)"></div>
+    <div style="width:25.5%;background:var(--c-intended)"></div>
+    <div style="width:34.0%;background:var(--c-misread)"></div>
+    <div style="width:10.8%;background:var(--c-split)"></div>
+  </div>
+  <div class="legend">
+    <div><span class="sw" style="background:var(--c-fault)"></span><span><b>412</b> confirmed: both readers say the text relies on a provision that is gone or misnamed</span></div>
+    <div><span class="sw" style="background:var(--c-intended)"></span><span><b>355</b> intended: historical or transitional wording, correct as written</span></div>
+    <div><span class="sw" style="background:var(--c-misread)"></span><span><b>473</b> script misreadings: the citation is to a federal Act, a tariff, a code or another document</span></div>
+    <div><span class="sw" style="background:var(--c-split)"></span><span><b>150</b> readers disagreed or could not decide. Not counted.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>What the 412 are</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Kind</th><th class="n">Statutes</th><th class="n">Regulations</th><th class="n">Total</th></tr></thead>
+    <tbody>
+    <tr><td>Cites a section or subdivision that is repealed</td><td class="n">93</td><td class="n">165</td><td class="n">258</td></tr>
+    <tr><td>Cites a section or subdivision that does not exist</td><td class="n">39</td><td class="n">55</td><td class="n">94</td></tr>
+    <tr><td>Cites at the wrong level, for example "clause 33 (b)" after section 33 was split into subsections</td><td class="n">23</td><td class="n">37</td><td class="n">60</td></tr>
+    <tr><td><b>Total</b></td><td class="n"><b>155</b></td><td class="n"><b>257</b></td><td class="n"><b>412</b></td></tr>
+    </tbody>
+  </table></div>
+  <p>The 412 sit in 190 different texts. 153 are a regulation citing a provision of a statute that has since been repealed or renumbered. That is the pattern you would expect when an Act is amended and the regulations under it are not updated in step.</p>
+</section>
+
+<section>
+  <h2>Seven examples, re-checked against the e-Laws text</h2>
+  <p class="muted small">For each of these, Claude re-read the cited section in the text downloaded from e-Laws, outside the parser. No person has checked any of them by hand, and no lawyer has.</p>
+  <div class="ex"><h3>A clause that was never there</h3>
+    <p>The City of Toronto Act, 2006, s. 21 (5), and the Municipal Act, 2001, s. 23.2 (5), each list powers that cannot be delegated, including <q>clauses 312 (4) (a) and (b)</q>. Section 312 of the Toronto Act has subsections (1) to (3) and no (4).</p>
+    <div class="cite"><a href="https://www.ontario.ca/laws/statute/06c11">S.O. 2006, c. 11, Sched. A</a> · <a href="https://www.ontario.ca/laws/statute/01m25">S.O. 2001, c. 25</a></div></div>
+  <div class="ex"><h3>A list that lost its last item</h3>
+    <p>The Ontario Provincial Police Collective Bargaining Act, 2006, s. 2, refers to <q>subparagraphs 2 i to vi of subsection (1)</q>. Paragraph 2 has subparagraphs i to v.</p>
+    <div class="cite"><a href="https://www.ontario.ca/laws/statute/06o35">S.O. 2006, c. 35, Sched. B</a></div></div>
+  <div class="ex"><h3>A section split in 2017, a citation left behind</h3>
+    <p>The Interjurisdictional Support Orders Act, 2002, s. 37 (1), refers to documents required under <q>clause 33 (b)</q>. A 2017 amendment added subsection 33 (2), so the clause is now 33 (1) (b).</p>
+    <div class="cite"><a href="https://www.ontario.ca/laws/statute/02i13">S.O. 2002, c. 13</a></div></div>
+  <div class="ex"><h3>A power to prescribe criteria for a repealed subsection</h3>
+    <p>The Arthur Wishart Act (Franchise Disclosure), 2000, s. 14 (1) (k), allows regulations <q>prescribing criteria for the purposes of subsections 13 (1) and (2)</q>. Subsection 13 (1) is repealed.</p>
+    <div class="cite"><a href="https://www.ontario.ca/laws/statute/00a03">S.O. 2000, c. 3</a></div></div>
+  <div class="ex"><h3>Clauses of a section rewritten in 1998</h3>
+    <p>R.R.O. 1990, Reg. 641, s. 4, directs a trust fund into investments <q>authorized for a trustee under clauses 26 (e), (g) and (h) of the Trustee Act</q>. Section 26 has had no clauses since the Red Tape Reduction Act, 1998 replaced it.</p>
+    <div class="cite"><a href="https://www.ontario.ca/laws/regulation/900641">R.R.O. 1990, Reg. 641</a> · <a href="https://www.ontario.ca/laws/statute/90t23">R.S.O. 1990, c. T.23</a></div></div>
+  <div class="ex"><h3>A clause where the Act has paragraphs</h3>
+    <p>The Planning Act, s. 47, refers to land <q>designated under clause 2 (1) (a) of the Greenbelt Act, 2005</q>. Subsection 2 (1) of the Greenbelt Act is a numbered list of paragraphs. It has no clause (a).</p>
+    <div class="cite"><a href="https://www.ontario.ca/laws/statute/90p13">R.S.O. 1990, c. P.13</a> · <a href="https://www.ontario.ca/laws/statute/05g01">S.O. 2005, c. 1</a></div></div>
+  <div class="ex"><h3>A regulation power that applies a repealed section</h3>
+    <p>The School Boards Collective Bargaining Act, 2014, s. 7, lets regulations provide for the application of <q>section 15.1 of the Labour Relations Act, 1995</q>. Section 15.1 was repealed in 2018.</p>
+    <div class="cite"><a href="https://www.ontario.ca/laws/statute/14s05">S.O. 2014, c. 5</a> · <a href="https://www.ontario.ca/laws/statute/95l01">S.O. 1995, c. 1, Sched. A</a></div></div>
+  <p>None of these is a claim about legal effect. The Legislation Act, 2006 and the courts have rules for reading a reference to a provision that has been repealed or replaced. Whether any of these matters in practice is a question for a lawyer.</p>
+</section>
+
+<section>
+  <h2>What the official record shows about volume</h2>
+  <p>These come straight from e-Laws and the province's legislative tables. No reader has judged them. They are counts, and they describe how much text is pending, spent or pointing backward.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Item</th><th class="n">Count</th><th>Source and caution</th></tr></thead>
+    <tbody>
+    <tr><td>Statute sections enacted and not yet in force</td><td class="n">984</td><td>e-Laws marks them. Normal for recent Acts.</td></tr>
+    <tr><td>Pending-amendment notes in statutes</td><td class="n">1,847</td><td>369 cite an amending Act from 2015 to 2017. The Condominium Act, 1998 still carries amendments passed in 2015.</td></tr>
+    <tr><td>Sections printed as repealed or omitted</td><td class="n">6,230</td><td>3,146 in statutes, 3,084 in regulations. This is how a consolidation works. It shows volume.</td></tr>
+    <tr><td>Citations of an Act the province lists as repealed</td><td class="n">1,619</td><td>939 are not in historical wording. The old Municipal Act (repealed 2003) is cited 146 times, mostly in 1990s regulations. Unread: many will be deliberate.</td></tr>
+    <tr><td>Regulations whose enabling Act is not in the current list</td><td class="n">5</td><td>Unread. Could be a title mismatch in the script.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Limits</h2>
+  <div class="note">
+    <p><b>The 412 are AI judgments of an AI-written parse.</b> The AI re-checked a handful against the source text. No person has checked any of them.</p>
+  </div>
+  <ul>
+    <li>The parser is new. If it misreads a section, both readers and Lean inherit the mistake. The readers saw the parsed structure, not the e-Laws page.</li>
+    <li>The script skipped about 20,000 citations it could not place, including those to federal Acts and to documents named only in context. Faults in those are not counted.</li>
+    <li>150 items where the readers disagreed are left out. Some are real.</li>
+    <li>French was compared only for statute structure. French regulations were not downloaded. One statute returned no French version from the e-Laws service.</li>
+    <li>e-Laws is a consolidation with a currency date. A provision can be amended between that date and today.</li>
+    <li>A stale citation is a drafting defect. It is often harmless. This audit cannot tell which ones change an outcome.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Why it may still be useful</h2>
+  <p>Ontario passes a red tape reduction bill most sessions. The work of finding dead references is done by hand, statute by statute. A citation index of the whole consolidation does that search in an afternoon and gives legislative counsel a list to accept or reject. The method is cheap and it is boring, and the next step would be the hard part: encoding the rules of one statute so that gaps and overlaps can be tested, with a lawyer reviewing each one.</p>
+</section>
+
+<section>
+  <h2>Method</h2>
+  <ol>
+    <li><b>Download.</b> Every current statute (857, English and French) and regulation (2,227, English) from the e-Laws service, one request at a time.</li>
+    <li><b>Parse.</b> Cut each text into sections and subdivisions with their status: in force, repealed, omitted, or not yet in force. 70,166 sections.</li>
+    <li><b>Read citations.</b> Regular expressions read forms such as <span class="mono">paragraph 3 of subsection 12 (1) of the Planning Act</span> and look up the place named.</li>
+    <li><b>Re-check in Lean.</b> The structure and 198,760 citations are written as Lean data and each lookup is checked again. 4,709 modules, no failures.</li>
+    <li><b>Two blind readings.</b> 80 model readers, each given a batch of flagged items with the citing words and the cited section's structure.</li>
+    <li><b>Source re-check.</b> Claude compared the cited section in nine items against the downloaded e-Laws text, bypassing the parser. Seven are shown above. No human review.</li>
+  </ol>
+<pre>python3 tools/elaws_fetch.py src/elaws all both
+python3 tools/elaws_parse.py src/elaws build/elaws
+python3 tools/check.py src/elaws build/elaws
+python3 tools/gen_lean.py build/elaws .
+lake build</pre>
+</section>
+
+<footer>
+  <p>Text of statutes and regulations: e-Laws, ontario.ca/laws. © King's Printer for Ontario. Reproduced under Ontario's policy on legal materials. This is not an official version.</p>
+  <p>Method after Lexifina (lean-us-law) and Andrew Koumoudjian (lean-qc-law). Inspiration from @richardsondx, Andrew Koumoudjian, Lexifina and Harley. Critique from Maaz and Michael Bommarito. All linked above. This page was drafted by AI and may contain errors.</p>
+</footer>
+</main>

@@ -1,0 +1,11 @@
+import OnLaw.S.R_980471
+import OnLaw.S.S_90e02
+
+namespace OnLaw.R_980471
+
+def refs0 : List Ref := [
+  ⟨⟨s_1, "", none⟩, ⟨OnLaw.S_90e02.s_43_1, "", none⟩⟩,
+  ⟨⟨s_7, "", none⟩, ⟨OnLaw.S_90e02.s_309, "", none⟩⟩]
+theorem refs0_ok : refs0.all Ref.ok = true := by decide +kernel
+
+end OnLaw.R_980471

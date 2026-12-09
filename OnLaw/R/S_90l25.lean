@@ -1,0 +1,56 @@
+import OnLaw.S.S_16f37
+import OnLaw.S.S_90l25
+
+namespace OnLaw.S_90l25
+
+def refs0 : List Ref := [
+  ⟨⟨s_1, "", none⟩, ⟨OnLaw.S_16f37.s_2, "1", some 0⟩⟩,
+  ⟨⟨s_1, "", none⟩, ⟨OnLaw.S_16f37.s_10, "2", some 1⟩⟩,
+  ⟨⟨s_31_1, "1", some 0⟩, ⟨OnLaw.S_90l25.s_31, "", none⟩⟩,
+  ⟨⟨s_31_1, "1", some 0⟩, ⟨OnLaw.S_90l25.s_31, "5", some 4⟩⟩,
+  ⟨⟨s_37, "2", some 1⟩, ⟨OnLaw.S_90l25.s_37, "1", some 0⟩⟩,
+  ⟨⟨s_173, "2", some 1⟩, ⟨OnLaw.S_90l25.s_173, "1", some 0⟩⟩,
+  ⟨⟨s_175, "3", some 2⟩, ⟨OnLaw.S_90l25.s_175, "2", some 1⟩⟩,
+  ⟨⟨s_175, "3/b", some 4⟩, ⟨OnLaw.S_90l25.s_175, "2", some 1⟩⟩,
+  ⟨⟨s_175, "4", some 5⟩, ⟨OnLaw.S_90l25.s_175, "2", some 1⟩⟩,
+  ⟨⟨s_176, "2", some 1⟩, ⟨OnLaw.S_90l25.s_176, "1", some 0⟩⟩,
+  ⟨⟨s_176, "3", some 2⟩, ⟨OnLaw.S_90l25.s_176, "2", some 1⟩⟩,
+  ⟨⟨s_192, "2", some 3⟩, ⟨OnLaw.S_90l25.s_192, "1", some 0⟩⟩,
+  ⟨⟨s_192, "3", some 4⟩, ⟨OnLaw.S_90l25.s_192, "2", some 3⟩⟩,
+  ⟨⟨s_192, "3", some 4⟩, ⟨OnLaw.S_90l25.s_192, "1/a", some 1⟩⟩,
+  ⟨⟨s_192, "3", some 4⟩, ⟨OnLaw.S_90l25.s_192, "1/b", some 2⟩⟩,
+  ⟨⟨s_192, "4", some 5⟩, ⟨OnLaw.S_90l25.s_192, "2", some 3⟩⟩,
+  ⟨⟨s_192, "4", some 5⟩, ⟨OnLaw.S_90l25.s_192, "3", some 4⟩⟩,
+  ⟨⟨s_192, "4", some 5⟩, ⟨OnLaw.S_90l25.s_192, "1/a", some 1⟩⟩,
+  ⟨⟨s_192, "4", some 5⟩, ⟨OnLaw.S_90l25.s_192, "1/b", some 2⟩⟩,
+  ⟨⟨s_192, "5", some 6⟩, ⟨OnLaw.S_90l25.s_192, "3", some 4⟩⟩,
+  ⟨⟨s_192, "6", some 7⟩, ⟨OnLaw.S_90l25.s_192, "3", some 4⟩⟩,
+  ⟨⟨s_193, "1", some 0⟩, ⟨OnLaw.S_90l25.s_192, "", none⟩⟩,
+  ⟨⟨s_194, "2", some 1⟩, ⟨OnLaw.S_90l25.s_192, "", none⟩⟩,
+  ⟨⟨s_206, "6", some 7⟩, ⟨OnLaw.S_90l25.s_206, "5", some 6⟩⟩,
+  ⟨⟨s_206, "8", some 9⟩, ⟨OnLaw.S_90l25.s_206, "1", some 0⟩⟩,
+  ⟨⟨s_206, "8", some 9⟩, ⟨OnLaw.S_90l25.s_206, "7", some 8⟩⟩,
+  ⟨⟨s_207, "", none⟩, ⟨OnLaw.S_90l25.s_206, "1", some 0⟩⟩,
+  ⟨⟨s_207, "", none⟩, ⟨OnLaw.S_90l25.s_206, "7", some 8⟩⟩,
+  ⟨⟨s_208, "1", some 0⟩, ⟨OnLaw.S_90l25.s_208, "1.1", some 4⟩⟩,
+  ⟨⟨s_208, "1", some 0⟩, ⟨OnLaw.S_90l25.s_208, "1.1/a", some 5⟩⟩,
+  ⟨⟨s_208, "1", some 0⟩, ⟨OnLaw.S_90l25.s_208, "1.1/b", some 6⟩⟩,
+  ⟨⟨s_208, "1/2", some 2⟩, ⟨OnLaw.S_90l25.s_208, "1.1/a", some 5⟩⟩,
+  ⟨⟨s_208, "1/2", some 2⟩, ⟨OnLaw.S_90l25.s_208, "1.1/b", some 6⟩⟩,
+  ⟨⟨s_208, "1/3", some 3⟩, ⟨OnLaw.S_90l25.s_208, "1.1/a", some 5⟩⟩,
+  ⟨⟨s_208, "1/3", some 3⟩, ⟨OnLaw.S_90l25.s_208, "1.1/b", some 6⟩⟩,
+  ⟨⟨s_208, "1.1", some 4⟩, ⟨OnLaw.S_90l25.s_208, "1", some 0⟩⟩,
+  ⟨⟨s_208, "1.1/a", some 5⟩, ⟨OnLaw.S_90l25.s_206, "", none⟩⟩,
+  ⟨⟨s_208, "1.2", some 7⟩, ⟨OnLaw.S_90l25.s_208, "1", some 0⟩⟩,
+  ⟨⟨s_208, "2", some 8⟩, ⟨OnLaw.S_90l25.s_208, "1", some 0⟩⟩,
+  ⟨⟨s_208, "3", some 9⟩, ⟨OnLaw.S_90l25.s_208, "1", some 0⟩⟩,
+  ⟨⟨s_208, "4", some 10⟩, ⟨OnLaw.S_90l25.s_208, "1", some 0⟩⟩,
+  ⟨⟨s_208, "5", some 11⟩, ⟨OnLaw.S_90l25.s_208, "1.1", some 4⟩⟩,
+  ⟨⟨s_208, "6", some 12⟩, ⟨OnLaw.S_90l25.s_208, "5", some 11⟩⟩,
+  ⟨⟨s_214, "1/a", some 1⟩, ⟨OnLaw.S_90l25.s_213, "", none⟩⟩,
+  ⟨⟨s_214, "2", some 3⟩, ⟨OnLaw.S_90l25.s_214, "1", some 0⟩⟩,
+  ⟨⟨s_214, "3", some 4⟩, ⟨OnLaw.S_90l25.s_214, "1", some 0⟩⟩,
+  ⟨⟨s_223, "1/a", some 1⟩, ⟨OnLaw.S_90l25.s_213, "4", some 10⟩⟩]
+theorem refs0_ok : refs0.all Ref.ok = true := by decide +kernel
+
+end OnLaw.S_90l25

@@ -1,0 +1,5 @@
+src/
+build/
+.lake/
+__pycache__/
+*.tmp

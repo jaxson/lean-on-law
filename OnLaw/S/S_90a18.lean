@@ -1,0 +1,13 @@
+import OnLaw.Kernel.Basic
+
+/-! Aliens' Real Property Act, R.S.O. 1990, c. A.18 (statute/90a18). Generated from e-Laws by tools/gen_lean.py. Not an official version.
+© King's Printer for Ontario. -/
+
+namespace OnLaw.S_90a18
+
+def s_1 : Sec := ⟨"1", "1", .inForce, [("", .inForce)], [""]⟩
+def s_2 : Sec := ⟨"2", "2", .inForce, [("", .inForce)], [""]⟩
+
+def index : List Sec := [s_1, s_2]
+
+end OnLaw.S_90a18

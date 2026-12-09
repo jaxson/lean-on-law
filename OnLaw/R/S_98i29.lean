@@ -1,0 +1,57 @@
+import OnLaw.S.S_17c14
+import OnLaw.S.S_98i29
+
+namespace OnLaw.S_98i29
+
+def refs0 : List Ref := [
+  ⟨⟨s_1, "1", some 0⟩, ⟨OnLaw.S_98i29.s_8, "", none⟩⟩,
+  ⟨⟨s_7, "", none⟩, ⟨OnLaw.S_98i29.s_5, "", none⟩⟩,
+  ⟨⟨s_7, "", none⟩, ⟨OnLaw.S_98i29.s_6, "", none⟩⟩,
+  ⟨⟨s_8, "2", some 1⟩, ⟨OnLaw.S_98i29.s_8, "4", some 3⟩⟩,
+  ⟨⟨s_8, "3", some 2⟩, ⟨OnLaw.S_98i29.s_8, "4", some 3⟩⟩,
+  ⟨⟨s_8_1, "4", some 3⟩, ⟨OnLaw.S_98i29.s_12, "", none⟩⟩,
+  ⟨⟨s_10, "d", some 7⟩, ⟨OnLaw.S_98i29.s_9, "b", some 2⟩⟩,
+  ⟨⟨s_11, "1", some 0⟩, ⟨OnLaw.S_98i29.s_9, "", none⟩⟩,
+  ⟨⟨s_11, "1", some 0⟩, ⟨OnLaw.S_98i29.s_10, "", none⟩⟩,
+  ⟨⟨s_12, "1", some 0⟩, ⟨OnLaw.S_98i29.s_8, "2", some 1⟩⟩,
+  ⟨⟨s_12, "1", some 0⟩, ⟨OnLaw.S_98i29.s_8, "3", some 2⟩⟩,
+  ⟨⟨s_12, "1", some 0⟩, ⟨OnLaw.S_98i29.s_8, "4", some 3⟩⟩,
+  ⟨⟨s_12, "1", some 0⟩, ⟨OnLaw.S_98i29.s_8_1, "", none⟩⟩,
+  ⟨⟨s_12, "3", some 5⟩, ⟨OnLaw.S_98i29.s_12, "1", some 0⟩⟩,
+  ⟨⟨s_13, "1", some 0⟩, ⟨OnLaw.S_98i29.s_5, "6", some 15⟩⟩,
+  ⟨⟨s_13, "1", some 0⟩, ⟨OnLaw.S_98i29.s_6, "4", some 9⟩⟩,
+  ⟨⟨s_13, "3", some 4⟩, ⟨OnLaw.S_98i29.s_14, "", none⟩⟩,
+  ⟨⟨s_15, "6", some 5⟩, ⟨OnLaw.S_98i29.s_5, "6", some 15⟩⟩,
+  ⟨⟨s_15, "6", some 5⟩, ⟨OnLaw.S_98i29.s_6, "4", some 9⟩⟩,
+  ⟨⟨s_16_1, "2", some 1⟩, ⟨OnLaw.S_98i29.s_16_1, "1", some 0⟩⟩,
+  ⟨⟨s_16_1, "3", some 2⟩, ⟨OnLaw.S_98i29.s_16_1, "2", some 1⟩⟩,
+  ⟨⟨s_17, "2", some 1⟩, ⟨OnLaw.S_98i29.s_17, "1", some 0⟩⟩,
+  ⟨⟨s_19, "b", some 2⟩, ⟨OnLaw.S_98i29.s_5, "3", some 5⟩⟩,
+  ⟨⟨s_20, "1", some 0⟩, ⟨OnLaw.S_98i29.s_5, "1", some 0⟩⟩,
+  ⟨⟨s_20, "2", some 1⟩, ⟨OnLaw.S_98i29.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_20, "3", some 2⟩, ⟨OnLaw.S_98i29.s_8, "2", some 1⟩⟩,
+  ⟨⟨s_20, "3", some 2⟩, ⟨OnLaw.S_98i29.s_8, "3", some 2⟩⟩,
+  ⟨⟨s_20, "4", some 3⟩, ⟨OnLaw.S_98i29.s_17, "2", some 1⟩⟩,
+  ⟨⟨s_20, "5", some 4⟩, ⟨OnLaw.S_98i29.s_19, "", none⟩⟩,
+  ⟨⟨s_20, "6", some 5⟩, ⟨OnLaw.S_98i29.s_20, "1", some 0⟩⟩,
+  ⟨⟨s_20, "6", some 5⟩, ⟨OnLaw.S_98i29.s_20, "2", some 1⟩⟩,
+  ⟨⟨s_20, "6", some 5⟩, ⟨OnLaw.S_98i29.s_20, "5", some 4⟩⟩,
+  ⟨⟨s_22, "", none⟩, ⟨OnLaw.S_17c14.s_227, "", none⟩⟩,
+  ⟨⟨s_24, "f", some 9⟩, ⟨OnLaw.S_98i29.s_7, "d", some 4⟩⟩,
+  ⟨⟨s_24, "g", some 10⟩, ⟨OnLaw.S_98i29.s_8, "1", some 0⟩⟩,
+  ⟨⟨s_24, "h.1", some 12⟩, ⟨OnLaw.S_98i29.s_9, "c", some 3⟩⟩,
+  ⟨⟨s_24, "h.2", some 13⟩, ⟨OnLaw.S_98i29.s_10, "e", some 8⟩⟩,
+  ⟨⟨s_24, "j.1", some 17⟩, ⟨OnLaw.S_98i29.s_18, "b", some 2⟩⟩,
+  ⟨⟨s_24, "m", some 20⟩, ⟨OnLaw.S_98i29.s_17, "1", some 0⟩⟩,
+  ⟨⟨s_24, "o", some 22⟩, ⟨OnLaw.S_98i29.s_19, "a", some 1⟩⟩,
+  ⟨⟨s_24, "o", some 22⟩, ⟨OnLaw.S_98i29.s_19, "b", some 2⟩⟩,
+  ⟨⟨s_24, "o", some 22⟩, ⟨OnLaw.S_98i29.s_19, "c", some 3⟩⟩,
+  ⟨⟨s_24, "q", some 28⟩, ⟨OnLaw.S_98i29.s_22_2, "", none⟩⟩,
+  ⟨⟨s_25, "2", some 6⟩, ⟨OnLaw.S_98i29.s_5, "1", some 0⟩⟩,
+  ⟨⟨s_25, "2", some 6⟩, ⟨OnLaw.S_98i29.s_5, "3", some 5⟩⟩,
+  ⟨⟨s_25, "3", some 7⟩, ⟨OnLaw.S_98i29.s_25, "1", some 0⟩⟩,
+  ⟨⟨s_25, "3", some 7⟩, ⟨OnLaw.S_98i29.s_25, "2", some 6⟩⟩,
+  ⟨⟨s_25, "3", some 7⟩, ⟨OnLaw.S_98i29.s_5, "1", some 0⟩⟩]
+theorem refs0_ok : refs0.all Ref.ok = true := by decide +kernel
+
+end OnLaw.S_98i29

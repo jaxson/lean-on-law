@@ -1,0 +1,15 @@
+import OnLaw.Kernel.Basic
+
+/-! NALOXONE KITS (regulation/220559). Generated from e-Laws by tools/gen_lean.py. Not an official version.
+© King's Printer for Ontario. -/
+
+namespace OnLaw.R_220559
+
+def s_1 : Sec := ⟨"1", "1", .inForce, [("", .inForce), ("a", .inForce), ("a/i", .inForce), ("a/ii", .inForce), ("b", .inForce), ("b/i", .inForce), ("b/ii", .inForce)], []⟩
+def s_2 : Sec := ⟨"2", "2", .inForce, [("", .inForce), ("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)], []⟩
+def s_3 : Sec := ⟨"3", "3", .inForce, [("", .inForce), ("1", .inForce), ("1/i", .inForce), ("1/ii", .inForce), ("1/iii", .inForce), ("2", .inForce), ("2/i", .inForce), ("2/ii", .inForce), ("2/iii", .inForce), ("2/iv", .inForce), ("2/v", .inForce), ("2/vi", .inForce)], []⟩
+def s_4 : Sec := ⟨"4", "4", .omitted, [("", .omitted)], []⟩
+
+def index : List Sec := [s_1, s_2, s_3, s_4]
+
+end OnLaw.R_220559

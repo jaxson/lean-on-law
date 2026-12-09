@@ -1,0 +1,115 @@
+{
+ "sectionStatus": {
+  "regulation:inForce": 33565,
+  "regulation:notInForce": 171,
+  "regulation:omitted": 1727,
+  "regulation:repealed": 1357,
+  "regulation:spent": 2,
+  "statute:inForce": 29213,
+  "statute:notInForce": 984,
+  "statute:omitted": 1337,
+  "statute:repealed": 1809,
+  "statute:spent": 1
+ },
+ "pendingNotesByYear": {
+  "statute:2015": 65,
+  "statute:2016": 1,
+  "statute:2017": 303,
+  "statute:2018": 89,
+  "statute:2019": 158,
+  "statute:2020": 188,
+  "statute:2021": 59,
+  "statute:2022": 20,
+  "statute:2023": 59,
+  "statute:2024": 147,
+  "statute:2025": 218,
+  "statute:2026": 540
+ },
+ "repealedActCites": {
+  "all": 1619,
+  "notHistorical": 939,
+  "top": [
+   [
+    "Municipal Act",
+    146
+   ],
+   [
+    "Condominium Act",
+    74
+   ],
+   [
+    "Police Services Act",
+    39
+   ],
+   [
+    "Family Benefits Act",
+    34
+   ],
+   [
+    "Toxics Reduction Act, 2009",
+    33
+   ],
+   [
+    "Long-Term Care Homes Act, 2007",
+    29
+   ],
+   [
+    "General Welfare Assistance Act",
+    28
+   ],
+   [
+    "Provincial Land Tax Act",
+    21
+   ],
+   [
+    "Apprenticeship and Certification Act, 1998",
+    20
+   ],
+   [
+    "Endangered Species Act, 2007",
+    20
+   ],
+   [
+    "Ontario College of Trades and Apprenticeship Act, 2009",
+    19
+   ],
+   [
+    "Day Nurseries Act",
+    18
+   ],
+   [
+    "Child and Family Services Act",
+    17
+   ],
+   [
+    "Climate Change Mitigation and Low-carbon Economy Act, 2016",
+    17
+   ],
+   [
+    "Vocational Rehabilitation Services Act",
+    16
+   ]
+  ]
+ },
+ "regsEnablingActNotCurrent": {
+  "count": 5,
+  "top": [
+   [
+    "Livestock and Livestock Products Act",
+    2
+   ],
+   [
+    "Racing Commission Act, 2000",
+    1
+   ],
+   [
+    "Community Care Access Corporations Act, 2001",
+    1
+   ],
+   [
+    "Building Ontario Businesses Initiative Act, 2022",
+    1
+   ]
+  ]
+ }
+}

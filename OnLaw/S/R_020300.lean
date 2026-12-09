@@ -1,0 +1,13 @@
+import OnLaw.Kernel.Basic
+
+/-! FUNDING FOR THERAPY AND COUNSELLING (regulation/020300). Generated from e-Laws by tools/gen_lean.py. Not an official version.
+© King's Printer for Ontario. -/
+
+namespace OnLaw.R_020300
+
+def s_1 : Sec := ⟨"1", "1", .inForce, [("", .inForce)], []⟩
+def s_2 : Sec := ⟨"2", "2", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce)], []⟩
+
+def index : List Sec := [s_1, s_2]
+
+end OnLaw.R_020300
