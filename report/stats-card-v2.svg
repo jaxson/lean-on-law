@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <rect width="1600" height="64" fill="#1a1a1a"/>
+  <text x="80" y="41" fill="#ffffff" font-size="22" font-weight="600">THIS IS AN EXPERIMENT, RUN ENTIRELY BY AI. Not a Government of Ontario publication.</text>
+  <text x="80" y="150" fill="#1a1a1a" font-size="54" font-weight="700">Ontario Law Audit Using AI &amp; Lean, v2</text>
+  <rect x="80" y="182" width="1440" height="5" fill="#1a1a1a"/>
+  <text x="80" y="236" fill="#4d4d4d" font-size="22" font-weight="700" letter-spacing="1">WHAT IT FOUND</text>
+  <text x="80" y="420" fill="#0066cc" font-size="200" font-weight="700" letter-spacing="-4">386</text>
+  <text x="80" y="478" fill="#1a1a1a" font-size="36" font-weight="700">potential issues flagged in Ontario's laws</text>
+  <text x="80" y="518" fill="#4d4d4d" font-size="23">Cross-references that point to a provision that is repealed,</text>
+  <text x="80" y="548" fill="#4d4d4d" font-size="23">missing or misnamed, per three AI checks. No human review yet.</text>
+  <rect x="80" y="580" width="700" height="1" fill="#cccccc"/>
+  <g font-weight="700" fill="#1a1a1a" font-size="40">
+    <text x="80" y="636">3,084</text><text x="300" y="636">198,760</text><text x="570" y="636">1,390</text>
+  </g>
+  <g fill="#4d4d4d" font-size="19">
+    <text x="80" y="664">statutes and</text><text x="80" y="688">regulations</text>
+    <text x="300" y="664">cross-references</text><text x="300" y="688">checked in Lean 4</text>
+    <text x="570" y="664">flagged, then checked</text><text x="570" y="688">three times by AI</text>
+  </g>
+  <text x="860" y="236" fill="#4d4d4d" font-size="22" font-weight="700" letter-spacing="1">HOW FAR IT GOES</text>
+  <rect x="860" y="262" width="660" height="76" fill="#f2f2f2"/><text x="884" y="311" fill="#1a1a1a" font-size="34" font-weight="700">L4</text><text x="964" y="298" fill="#1a1a1a" font-size="25" font-weight="700">Facts, judgment and legal weight</text><text x="964" y="325" fill="#4d4d4d" font-size="20" font-weight="400">Not attempted</text><rect x="860" y="346" width="660" height="76" fill="#f2f2f2"/><text x="884" y="395" fill="#1a1a1a" font-size="34" font-weight="700">L3</text><text x="964" y="382" fill="#1a1a1a" font-size="25" font-weight="700">Executable rules</text><text x="964" y="409" fill="#4d4d4d" font-size="20" font-weight="400">Not attempted</text><rect x="860" y="430" width="660" height="76" fill="#f2f2f2"/><text x="884" y="479" fill="#1a1a1a" font-size="34" font-weight="700">L2</text><text x="964" y="466" fill="#1a1a1a" font-size="25" font-weight="700">Typed quantities</text><text x="964" y="493" fill="#4d4d4d" font-size="20" font-weight="400">Not attempted</text><rect x="860" y="514" width="660" height="76" fill="#0066cc"/><text x="884" y="563" fill="#ffffff" font-size="34" font-weight="700">L1</text><text x="964" y="550" fill="#ffffff" font-size="25" font-weight="700">Citation graph</text><text x="964" y="577" fill="#ffffff" font-size="20" font-weight="700">THIS EXPERIMENT</text><rect x="860" y="598" width="660" height="76" fill="#f2f2f2"/><text x="884" y="647" fill="#1a1a1a" font-size="34" font-weight="700">L0</text><text x="964" y="634" fill="#1a1a1a" font-size="25" font-weight="700">Source text</text><text x="964" y="661" fill="#4d4d4d" font-size="20" font-weight="400">Read from e-Laws</text>
+  <text x="860" y="704" fill="#4d4d4d" font-size="19">Five levels of "compiling the law", after Michael Bommarito,</text>
+  <text x="860" y="730" fill="#4d4d4d" font-size="19">"Compiling the law" (7 Dec 2026). michaelbommarito.com/blog/compiling-the-law</text>
+  <rect x="80" y="770" width="1440" height="1" fill="#cccccc"/>
+  <text x="80" y="814" fill="#1a1a1a" font-size="23" font-weight="600">A citation audit, not a formalization of the law. No findings about legal effect.</text>
+  <text x="80" y="848" fill="#4d4d4d" font-size="21">Report: claude.ai/artifact/4r8QxNoZKu71s5VTpVHqUx   ·   Code and data: github.com/jaxson/lean-on-law   ·   e-Laws to 27 Nov 2026</text>
+</svg>

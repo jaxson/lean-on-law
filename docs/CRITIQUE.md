@@ -65,3 +65,16 @@ Rules as typed terms (who, condition, consequence, amounts, dates), with theorem
 overlap, a threshold leaves a gap, a definition is circular, an amendment leaves a condition that can never hold.
 That is section-by-section work on one statute. A candidate: the notice-of-termination tiers in the Employment
 Standards Act, 2000 (ss. 57 and 58), where gaps and overlaps at the boundaries can be stated and proved.
+
+## After publication (9 Dec 2026)
+
+* **A wrong example.** The report's lead example (City of Toronto Act, 2006, s. 21 (5)) was a historical citation to
+  the old Municipal Act. A LinkedIn reader caught it. Cause and fix are in the README under "Version 2".
+* **"Lean can't catch errors in the parser or hallucinations by the LLM, so it doesn't add value."** (Josh Lokko, on
+  LinkedIn.) Accepted. Lean confirms the lookup and nothing upstream. The raw-text check added in version 2 is the
+  response to parser and reader error. Lean is not.
+* **Courts read past drafting errors; some fixes need no bill.** A commenter noted that a court would ask what the
+  legislature meant, and that s. 42 of the Legislation Act, 2006 lets the Chief Legislative Counsel correct clerical
+  errors where legal effect does not change. Sorting clerical fixes from changes to the law is a judgment about intent
+  and is outside this audit.
+* **A citation graph was requested.** Published as `data/citation_graph.json` and drawn in the report.

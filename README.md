@@ -6,13 +6,43 @@ This is **not a formalization of Ontario law**. Read [docs/CRITIQUE.md](docs/CRI
 criticisms made of the projects this one copies ([lexifina/lean-us-law](https://github.com/lexifina/lean-us-law),
 [andrewkoumoudjian/lean-qc-law](https://github.com/andrewkoumoudjian/lean-qc-law)) and says which apply here. Most do.
 
-Status: an experiment, 9 Dec 2026. Report: [report/index.html](report/index.html), published at
-https://claude.ai/artifact/4r8QxNoZKu71s5VTpVHqUx. The code, the readings and the report were produced with Claude.
+Status: an experiment, version 2, 9 Dec 2026. Report: [report/index.html](report/index.html), published at
+https://claude.ai/artifact/4r8QxNoZKu71s5VTpVHqUx. The code, the readings and the report were produced with Claude. No
+person, and no lawyer, has reviewed the findings.
 
-Result: a script flagged 1,390 citations. Two independent model readings agreed on 93.2% and confirmed 412 as a live
-citation of a provision that is repealed, missing or cited at the wrong level ([data/faults.jsonl](data/faults.jsonl);
-all 1,390 with both readers' reasons in [data/triage.jsonl](data/triage.jsonl)). Claude re-checked nine against the
-downloaded e-Laws text. No person, and no lawyer, has reviewed any. A confirmed item is a drafting defect, not a finding about legal effect.
+**Read this as a citation audit.** On the five levels in Michael Bommarito's
+["Compiling the law"](https://michaelbommarito.com/blog/compiling-the-law/) (source text, citation graph, typed
+quantities, executable rules, facts and judgment), this is level 1. Nothing here encodes what a provision means.
+
+Result: a script flagged 1,390 citations. Two independent AI readings agreed on 93.2% and passed 412. A third AI check
+against the raw e-Laws text, added in version 2, kept 386 as a live citation of a provision that is repealed, missing
+or cited at the wrong level. A confirmed item is a drafting defect, not a finding about legal effect.
+
+| File | What it holds |
+|---|---|
+| [data/faults_v2.jsonl](data/faults_v2.jsonl) | The 386 confirmed items, with all three verdicts and reasons |
+| [data/verification.jsonl](data/verification.jsonl) | All 412 that passed two readers, with the raw-text verdict |
+| [data/triage.jsonl](data/triage.jsonl) | All 1,390 flagged items with both readers' reasons |
+| [data/citation_graph.json](data/citation_graph.json) | The citation graph: 2,376 texts, 5,419 citing pairs, 33,939 citations |
+| [report/citation-graph.svg](report/citation-graph.svg) | The 70 most connected statutes, drawn |
+
+## Version 2: what changed and why
+
+Version 1 used the City of Toronto Act, 2006, s. 21 (5) as an example of a citation to a missing clause. It was wrong.
+The lead-in to that list names "the old Municipal Act, as those provisions read on December 31, 2002". A reader on
+LinkedIn caught it. The item was never among the 412 (one AI reader had marked it unsure); it was picked as an example
+from an early spot check and not checked against the confirmed list.
+
+The gap it exposed was real: the AI readers saw a parsed outline, and a lead-in above a list item could be lost. So:
+
+1. `tools/verify_prep.py` cuts the raw text around each confirmed citation (about 3,200 characters before it) and the
+   cited section from the downloaded HTML, bypassing the parser.
+2. 45 AI verifiers were told to refute each of the 412 from that text. 386 held, 5 were refuted, 21 undecided.
+3. `tools/gen_graph.py` publishes the citation graph, which a commenter asked for.
+4. The report adds a table of what each safeguard catches and misses, and Bommarito's five levels.
+
+Known gap still open: `tools/check.py` does not yet read lead-ins above a list item, so it still flags such citations.
+The raw-text check is what removes them.
 
 ## What it does
 
@@ -38,7 +68,8 @@ downloaded e-Laws text. No person, and no lawyer, has reviewed any. A confirmed 
 | Read and resolved to a provision in force | 203,950 |
 | Emitted to Lean | 198,760 |
 | Candidates: cited provision missing, repealed, or cited at the wrong level | 1,390 |
-| Confirmed by both readers | 412 |
+| Passed both AI readers | 412 |
+| Confirmed by the raw-text check (version 2) | 386 |
 | Judged intended (historical or transitional) by both | 355 |
 | Judged a script misreading by both | 473 |
 | Citations of an Act the official table lists as repealed (no Lean check) | 1,619 |
